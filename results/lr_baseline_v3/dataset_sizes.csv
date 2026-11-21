@@ -1,0 +1,6 @@
+Domain,Training Samples,Validation Samples,Test Samples
+Product Reviews,163823,23403,46808
+Movie Reviews,37261,5323,10646
+Hotel Reviews,7812,1116,2232
+Tweets,7735,1105,2210
+Total,216631,30947,61896
