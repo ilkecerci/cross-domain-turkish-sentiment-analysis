@@ -25,6 +25,7 @@ This project investigates the cross-domain generalization capabilities of Transf
 
 - Product Reviews
 - Movie Reviews
+- Hotel Reviews
 - Tweets
 
 ## Models
