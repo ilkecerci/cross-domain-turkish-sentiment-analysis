@@ -1,0 +1,5 @@
+source,learning_rate,per_device_train_batch_size,gradient_accumulation_steps,num_train_epochs,weight_decay,fp16,seed,metric_for_best_model,max_length,n_train,n_val,gpu
+Movie Reviews,2e-05,16,1,3,0.01,True,42,macro_f1,256,37261,5323,NVIDIA GeForce RTX 3050 Ti Laptop GPU
+Product Reviews,2e-05,16,1,3,0.01,True,42,macro_f1,256,163823,23403,NVIDIA GeForce RTX 3050 Ti Laptop GPU
+Hotel Reviews,2e-05,16,1,3,0.01,True,42,macro_f1,256,7812,1116,NVIDIA GeForce RTX 3050 Ti Laptop GPU
+Tweets,2e-05,16,1,3,0.01,True,42,macro_f1,256,7735,1105,NVIDIA GeForce RTX 3050 Ti Laptop GPU

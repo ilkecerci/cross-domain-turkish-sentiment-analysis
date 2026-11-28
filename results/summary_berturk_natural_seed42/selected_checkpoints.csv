@@ -1,0 +1,5 @@
+source,best_epoch,best_step,best_val_macro_f1,best_val_loss,model_folder
+Movie Reviews,2,4658,0.9464587336209633,0.2086864411830902,models/berturk_movie_reviews_natural_seed42
+Product Reviews,2,20478,0.8533800815003084,0.12177971005439758,models/berturk_product_reviews_natural_seed42
+Hotel Reviews,2,978,0.9811761304080673,0.07674089819192886,models/berturk_hotel_reviews_natural_seed42
+Tweets,3,1452,0.9240498886606066,0.3120889365673065,models/berturk_tweets_natural_seed42
