@@ -1,0 +1,5 @@
+configuration,target,steps_per_epoch,estimated_minutes
+lodo_movie,Movie Reviews,11211,86.0
+lodo_product,Product Reviews,3301,36.0
+lodo_hotel,Hotel Reviews,13052,101.0
+lodo_tweets,Tweets,13056,107.0

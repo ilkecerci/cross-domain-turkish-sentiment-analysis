@@ -1,0 +1,5 @@
+configuration,target,n_train_lodo,n_train_movie,n_train_product,n_train_hotel,n_train_tweets,largest_source_share,smallest_single_source
+lodo_movie,Movie Reviews,179370,,163823.0,7812.0,7735.0,0.913324413224062,7735
+lodo_product,Product Reviews,52808,37261.0,,7812.0,7735.0,0.7055938494167551,7735
+lodo_hotel,Hotel Reviews,208819,37261.0,163823.0,,7735.0,0.7845215234245926,7735
+lodo_tweets,Tweets,208896,37261.0,163823.0,7812.0,,0.7842323452818627,7812

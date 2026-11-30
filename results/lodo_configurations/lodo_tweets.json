@@ -1,0 +1,88 @@
+{
+  "configuration": "lodo_tweets",
+  "dataset_version": "V3",
+  "datasets": {
+    "train": {
+      "file": "train_4domain_natural_v3.csv",
+      "bytes": 58550545,
+      "rows": 216631,
+      "md5": "ce403e19c3c15cc35d291d8bdfa11cbc"
+    },
+    "val": {
+      "file": "val_4domain_natural_v3.csv",
+      "bytes": 8344800,
+      "rows": 30947,
+      "md5": "d0db5b10d365eda1cfdc0127cdcb238a"
+    },
+    "test": {
+      "file": "test_4domain_natural_v3.csv",
+      "bytes": 16702026,
+      "rows": 61896,
+      "md5": "75b916c7eccd86b9bffec7933db32a51"
+    }
+  },
+  "target_domain": "Tweets",
+  "source_domains": [
+    "Movie Reviews",
+    "Product Reviews",
+    "Hotel Reviews"
+  ],
+  "train": {
+    "file": "train_4domain_natural_v3.csv",
+    "filter": {
+      "Domain": [
+        "Movie Reviews",
+        "Product Reviews",
+        "Hotel Reviews"
+      ]
+    },
+    "n": 208896,
+    "class_distribution": {
+      "Positive": 175952,
+      "Negative": 32944
+    },
+    "domain_distribution": {
+      "Product Reviews": 163823,
+      "Movie Reviews": 37261,
+      "Hotel Reviews": 7812
+    }
+  },
+  "validation": {
+    "file": "val_4domain_natural_v3.csv",
+    "filter": {
+      "Domain": [
+        "Movie Reviews",
+        "Product Reviews",
+        "Hotel Reviews"
+      ]
+    },
+    "n": 29842,
+    "class_distribution": {
+      "Positive": 25136,
+      "Negative": 4706
+    },
+    "domain_distribution": {
+      "Product Reviews": 23403,
+      "Movie Reviews": 5323,
+      "Hotel Reviews": 1116
+    }
+  },
+  "test": {
+    "file": "test_4domain_natural_v3.csv",
+    "filter": {
+      "Domain": [
+        "Tweets"
+      ]
+    },
+    "n": 2210,
+    "class_distribution": {
+      "Positive": 1217,
+      "Negative": 993
+    }
+  },
+  "rules": [
+    "target domain excluded from training and checkpoint selection",
+    "checkpoint selected on the validation set of the source domains only",
+    "original V3 partitions and sentiment labels unchanged"
+  ]
+}

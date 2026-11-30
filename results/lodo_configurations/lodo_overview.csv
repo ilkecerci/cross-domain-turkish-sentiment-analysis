@@ -1,0 +1,5 @@
+configuration,target,sources,n_train,train_negative_share,n_val,val_negative_share,n_test_target,test_negative_share
+lodo_movie,Movie Reviews,Product + Hotel + Tweets,179370,0.09906338852650945,25624,0.09908679363097096,10646,0.5005635919594214
+lodo_product,Product Reviews,Movie + Hotel + Tweets,52808,0.49373201030146946,7544,0.4937698833510074,46808,0.06317296188685695
+lodo_hotel,Hotel Reviews,Movie + Product + Tweets,208819,0.1555126688663388,29831,0.1555093694478898,2232,0.5049283154121864
+lodo_tweets,Tweets,Movie + Product + Hotel,208896,0.15770526960784315,29842,0.15769720528114736,2210,0.4493212669683258

@@ -1,0 +1,88 @@
+{
+  "configuration": "lodo_hotel",
+  "dataset_version": "V3",
+  "datasets": {
+    "train": {
+      "file": "train_4domain_natural_v3.csv",
+      "bytes": 58550545,
+      "rows": 216631,
+      "md5": "ce403e19c3c15cc35d291d8bdfa11cbc"
+    },
+    "val": {
+      "file": "val_4domain_natural_v3.csv",
+      "bytes": 8344800,
+      "rows": 30947,
+      "md5": "d0db5b10d365eda1cfdc0127cdcb238a"
+    },
+    "test": {
+      "file": "test_4domain_natural_v3.csv",
+      "bytes": 16702026,
+      "rows": 61896,
+      "md5": "75b916c7eccd86b9bffec7933db32a51"
+    }
+  },
+  "target_domain": "Hotel Reviews",
+  "source_domains": [
+    "Movie Reviews",
+    "Product Reviews",
+    "Tweets"
+  ],
+  "train": {
+    "file": "train_4domain_natural_v3.csv",
+    "filter": {
+      "Domain": [
+        "Movie Reviews",
+        "Product Reviews",
+        "Tweets"
+      ]
+    },
+    "n": 208819,
+    "class_distribution": {
+      "Positive": 176345,
+      "Negative": 32474
+    },
+    "domain_distribution": {
+      "Product Reviews": 163823,
+      "Movie Reviews": 37261,
+      "Tweets": 7735
+    }
+  },
+  "validation": {
+    "file": "val_4domain_natural_v3.csv",
+    "filter": {
+      "Domain": [
+        "Movie Reviews",
+        "Product Reviews",
+        "Tweets"
+      ]
+    },
+    "n": 29831,
+    "class_distribution": {
+      "Positive": 25192,
+      "Negative": 4639
+    },
+    "domain_distribution": {
+      "Product Reviews": 23403,
+      "Movie Reviews": 5323,
+      "Tweets": 1105
+    }
+  },
+  "test": {
+    "file": "test_4domain_natural_v3.csv",
+    "filter": {
+      "Domain": [
+        "Hotel Reviews"
+      ]
+    },
+    "n": 2232,
+    "class_distribution": {
+      "Negative": 1127,
+      "Positive": 1105
+    }
+  },
+  "rules": [
+    "target domain excluded from training and checkpoint selection",
+    "checkpoint selected on the validation set of the source domains only",
+    "original V3 partitions and sentiment labels unchanged"
+  ]
+}
