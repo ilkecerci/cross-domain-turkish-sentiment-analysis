@@ -1,0 +1,8 @@
+{
+  "eval_loss": 0.6200702786445618,
+  "eval_accuracy": 0.9690210656753407,
+  "eval_precision": 0.891738194245528,
+  "eval_recall": 0.8304537241765584,
+  "eval_macro_f1": 0.8580646167823914,
+  "best_checkpoint": "../checkpoints/berturk_product_reviews_weighted_seed123\\checkpoint-20478"
+}

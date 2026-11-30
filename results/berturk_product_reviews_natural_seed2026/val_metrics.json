@@ -1,0 +1,8 @@
+{
+  "eval_loss": 0.15799769759178162,
+  "eval_accuracy": 0.9679528265606974,
+  "eval_precision": 0.8824861405155875,
+  "eval_recall": 0.8317765386057463,
+  "eval_macro_f1": 0.8550256103457115,
+  "best_checkpoint": "../checkpoints/berturk_product_reviews_natural_seed2026\\checkpoint-30717"
+}

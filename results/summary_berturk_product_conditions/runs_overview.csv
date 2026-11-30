@@ -1,0 +1,13 @@
+mode,seed,n_train,class_distribution,optimizer_steps,train_minutes
+natural,42,163823,"{'Positive': 153476, 'Negative': 10347}",30717,74.4
+weighted,42,163823,"{'Positive': 153476, 'Negative': 10347}",30717,74.1
+balanced,42,20694,"{'Negative': 10347, 'Positive': 10347}",3882,11.7
+sizematched,42,20694,"{'Positive': 19387, 'Negative': 1307}",3882,11.6
+natural,123,163823,"{'Positive': 153476, 'Negative': 10347}",30717,73.3
+weighted,123,163823,"{'Positive': 153476, 'Negative': 10347}",30717,73.9
+balanced,123,20694,"{'Negative': 10347, 'Positive': 10347}",3882,11.7
+sizematched,123,20694,"{'Positive': 19387, 'Negative': 1307}",3882,11.6
+natural,2026,163823,"{'Positive': 153476, 'Negative': 10347}",30717,73.2
+weighted,2026,163823,"{'Positive': 153476, 'Negative': 10347}",30717,73.8
+balanced,2026,20694,"{'Negative': 10347, 'Positive': 10347}",3882,11.7
+sizematched,2026,20694,"{'Positive': 19387, 'Negative': 1307}",3882,11.6
