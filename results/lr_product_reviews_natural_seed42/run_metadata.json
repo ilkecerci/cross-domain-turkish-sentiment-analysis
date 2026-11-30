@@ -1,0 +1,43 @@
+{
+  "model": "LogisticRegression",
+  "condition": "natural",
+  "seed": 42,
+  "source_domain": "Product Reviews",
+  "hyperparameters": {
+    "max_features": 20000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "train_samples": 163823,
+  "train_class_counts": {
+    "Negative": 10347,
+    "Positive": 153476
+  },
+  "train_time_sec": 32.3168,
+  "n_iter_actual": 41,
+  "source_val_macro_f1": 0.7274410253879857,
+  "datasets": {
+    "train": {
+      "file": "train_4domain_natural_v3.csv",
+      "bytes": 58550545,
+      "rows": 216631,
+      "md5": "ce403e19c3c15cc35d291d8bdfa11cbc"
+    },
+    "val": {
+      "file": "val_4domain_natural_v3.csv",
+      "bytes": 8344800,
+      "rows": 30947,
+      "md5": "d0db5b10d365eda1cfdc0127cdcb238a"
+    },
+    "test": {
+      "file": "test_4domain_natural_v3.csv",
+      "bytes": 16702026,
+      "rows": 61896,
+      "md5": "75b916c7eccd86b9bffec7933db32a51"
+    }
+  }
+}

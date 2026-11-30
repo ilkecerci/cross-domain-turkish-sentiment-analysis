@@ -1,0 +1,176 @@
+ext_index,ext_text,ext_label,removal_reason,match_source,match_domain,match_split,match_text,match_label,label_conflict,tfidf_similarity,is_normalized_exact
+34027,"
+                      İ",Positive,main_exact_and_near,main_dataset,Product Reviews,test,i,Positive,False,1.0,True
+8930,"
+                      10/8
+        
+            ",Positive,main_near_duplicate,main_dataset,Product Reviews,train,10/8.5,Positive,False,1.0,False
+26852,"
+                      10/6
+        
+            ",Negative,main_near_duplicate,main_dataset,Product Reviews,train,10/8.5,Positive,True,1.0,False
+31453,"
+                      kült
+        
+            ",Positive,internal_exact_duplicate,external_internal,External Validation,external_row_19430,"
+                      kült!
+        
+            ",Positive,False,1.0,True
+45064,"
+                      10/0...
+        
+            ",Negative,main_near_duplicate,main_dataset,Product Reviews,train,10/8.5,Positive,True,1.0,False
+46390,"
+                      kötü...
+        
+            ",Negative,main_exact_and_near,main_dataset,Product Reviews,train,kötü,Negative,False,1.0,True
+32276,"
+                      vasat!
+        
+            ",Negative,internal_exact_duplicate,external_internal,External Validation,external_row_30137,"
+                      vasat.
+        
+            ",Negative,False,1.0,True
+39577,"
+                      vasat
+        
+            ",Negative,internal_exact_duplicate,external_internal,External Validation,external_row_30137,"
+                      vasat.
+        
+            ",Negative,False,1.0,True
+8602,"
+                      Dehşet..
+        
+            ",Positive,main_exact_and_near,main_dataset,Product Reviews,train,dehşet,Positive,False,1.0,True
+19503,"
+                      harika!!
+        
+            ",Positive,main_exact_and_near,main_dataset,Product Reviews,test,harika.,Positive,False,1.0,True
+26585,"
+                      MÜTHİŞ!
+        
+            ",Positive,main_exact_and_near,main_dataset,Product Reviews,test,müthiş...,Positive,False,1.0,True
+16145,"
+                      kötüydü
+        
+            ",Negative,main_near_duplicate,main_dataset,Movie Reviews,val, kötüydü kötüydü kötüydü... ,Negative,False,1.0,False
+22296,"
+                      çok iyi....
+        
+            ",Positive,main_exact_and_near,main_dataset,Product Reviews,test,çok iyi ...,Positive,False,1.0,True
+26400,"
+                      Süperdi..
+        
+            ",Positive,internal_exact_duplicate,external_internal,External Validation,external_row_8808,"
+                      süperdi...
+        
+            ",Positive,False,1.0,True
+30107,"
+                      GÜZELDİ
+        
+            ",Positive,main_exact_and_near,main_dataset,Product Reviews,test,güzeldi,Positive,False,1.0,True
+36278,"
+                      Süper👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍z
+        
+            ",Positive,main_near_duplicate,main_dataset,Product Reviews,train,süper ?? ,Positive,False,1.0,False
+45978,"
+                      olmamış..
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,train, olmamış... ,Negative,False,1.0,True
+154,"
+                      Mukemmel!!!!!!!!!!!!!
+        
+            ",Positive,main_exact_and_near,main_dataset,Product Reviews,train,mukemmel.,Positive,False,1.0,True
+3743,"
+                      muhteşem...
+        
+            ",Positive,main_exact_and_near,main_dataset,Product Reviews,test,muhteşem,Positive,False,1.0,True
+18208,"
+                      mükemmel ....
+        
+            ",Positive,main_exact_and_near,main_dataset,Product Reviews,test,mükemmel ,Positive,False,1.0,True
+9877,"
+                      sıradan bir filim gibi geliyor bana jackie chan  her zamanki tarzıyla aynı filimlerinden biri her zamanki gibi koşuyor atlıyor zıplıyor pek beyenmedim açıkcası ama meraklıları sever umarım
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,train, sıradan bir filim gibi geliyor bana jackie chan her zamanki tarzıyla aynı filimlerinden biri her zamanki gibi koşuyor atlıyor zıplıyor pek beyenmedim açıkcası ama meraklıları sever umarım ,Negative,False,1.0,True
+14307,"
+                      OSMAN2003 benden önce davranmış.       Adamlar filmi dikkatli izlemiyorlar, ondan sonra da iyi değildi, keşke gitmeseydim falan filan diyorlar.       OSMAN2003’ün yazısını okuyun ve filmi dikkatle izleyin ondan sonra ne olduğunu çok rahat anlarsınız.
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train," OSMAN2003 benden önce davranmış. Adamlar filmi dikkatli izlemiyorlar, ondan sonra da iyi değildi, keşke gitmeseydim falan filan diyorlar. OSMAN2003’ün yazısını okuyun ve filmi dikkatle izleyin ondan sonra ne olduğunu çok rahat anlarsınız. ",Positive,False,1.0,True
+29137,"
+                      Konusuna aldanıp paranıza ve zamanınıza yazık etmeyin derim..
+
+Sanatsal filmleri seven biri olarak bu filmde inanılmaz sıkıldım..Gitmiyor yahu, resmen ilerlemiyor film..Zaten elle tutulur bir konusu ve işlenişi de yok filmin..
+
+Böyle filmlerle Ne Yerelleşebiliriz ne de evrenselleşebilriiz..Bu fimllr zaman kaybından başka bir şey değil..
+
+İnsan'ın empati kurabileciği hiçbir özelliği de yok filmin...
+
+Bir tek olumlu tarafını dahi göremedim..
+
+0/10
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,train," Konusuna aldanıp paranıza ve zamanınıza yazık etmeyin derim.. Sanatsal filmleri seven biri olarak bu filmde inanılmaz sıkıldım..Gitmiyor yahu, resmen ilerlemiyor film..Zaten elle tutulur bir konusu ve işlenişi de yok filmin.. Böyle filmlerle Ne Yerelleşebiliriz ne de evrenselleşebilriiz..Bu fimllr zaman kaybından başka bir şey değil.. İnsan'ın empati kurabileciği hiçbir özelliği de yok filmin... Bir tek olumlu tarafını dahi göremedim.. 0/10 ",Negative,False,1.0,True
+27384,"
+                      güzel filmdi
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test, Güzel filmdi. ,Positive,False,1.0,True
+15044,"
+                      ben filmi gayet başarılı buldum ... baştan sona sürükleyici ve kaliteli bir aksiyon filmi ... 2. film die hard serisinin (nedense) en zayıf halkası olarak görülüyor ama bence en az diğerki filmler kadar iyi ve başarılı bir film ... oyuncular,yönetim,senaryo,efektler vs. gayet iyi  ...uçağın kanadında gelişen olayları ağızım açık izledim :D ... die hard seri olrak izlenmesi gerekir ... 10/8 ...
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train," ben filmi gayet başarılı buldum ... baştan sona sürükleyici ve kaliteli bir aksiyon filmi ... 2. film die hard serisinin (nedense) en zayıf halkası olarak görülüyor ama bence en az diğerki filmler kadar iyi ve başarılı bir film ... oyuncular,yönetim,senaryo,efektler vs. gayet iyi ...uçağın kanadında gelişen olayları ağızım açık izledim :D ... die hard seri olrak izlenmesi gerekir ... 10/8 ... ",Positive,False,1.0,True
+14888,"
+                      filmi geçen gece izledim ve ağlamaktan resmen başım  ağrıdı filmi acemice bulanlara şaşırıyorum oyuncular popüler olmayınca filmin içinde küfür yer almayınca acemi mi oluyor oyuncular pek tanıdık değil ki belki ama filmde yer alan bütün oyuncular rollerinin hakkını tam anlamıyla vermişler çok tanıdık bilindik bir hikaye idi ama ancak bu kadar güzel anlatılabilir bilindik bir hikaye ancak bu  kadar güzel hiç bilmiyormuş gibi izletilebilinirdi acemice bulan arkadaşların filmi tekrar izlemelerini öneriyorum
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,train, filmi geçen gece izledim ve ağlamaktan resmen başım ağrıdı filmi acemice bulanlara şaşırıyorum oyuncular popüler olmayınca filmin içinde küfür yer almayınca acemi mi oluyor oyuncular pek tanıdık değil ki belki ama filmde yer alan bütün oyuncular rollerinin hakkını tam anlamıyla vermişler çok tanıdık bilindik bir hikaye idi ama ancak bu kadar güzel anlatılabilir bilindik bir hikaye ancak bu kadar güzel hiç bilmiyormuş gibi izletilebilinirdi acemice bulan arkadaşların filmi tekrar izlemelerini öneriyorum ,Negative,False,1.0,True
+13534,"
+                      İzleyici ,röntgencidir.Film boyunca kaç daireyi röntgenlediniz farkında mısınız?James Stewart elinde dürbünü,ayağı kırılmış bir gazetenin fotografçısı..Çok meraklı bir kişilik..Tek tek merakımızı gideriyor karşı dairedekilerin perdelerini bize açarak..Filmin giriş sahnesinde zaten tepeden inmeye başlayan kamera sizi şöyle bir dolaştırıyor binaların üzerinde,pencereleri görüyorsunuz;açık perdeler,birbirine yakın balkonlar..Stewart da meraklı bir sakini o binaların ve de o koltukta kalması gerekiyor bir süre dinlenmesi..Zarif ve güzeller güzeli nişanlısı yanında ..O da en az kendisi kadar meraklı.Hitchcock'un vazgeçemediği sarışın başrol bayan karakteri..Akıllı,güzel,zarif..ve başlıyorsunuz merak etmeye,karakterle özdeşleşip olayları çözmeye,akıl yürütmeye..heyecanlanmaya .Hitchcock bunu her filminde o kadar  iyi başarıyor ki;sizi filme dahil edebiliyor her zaman.Sanırım başarısı ve izleyiciyi ""gerebilmesi"" de buradan kaynaklı.
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,val," İzleyici ,röntgencidir.Film boyunca kaç daireyi röntgenlediniz farkında mısınız?James Stewart elinde dürbünü,ayağı kırılmış bir gazetenin fotografçısı..Çok meraklı bir kişilik..Tek tek merakımızı gideriyor karşı dairedekilerin perdelerini bize açarak..Filmin giriş sahnesinde zaten tepeden inmeye başlayan kamera sizi şöyle bir dolaştırıyor binaların üzerinde,pencereleri görüyorsunuz;açık perdeler,birbirine yakın balkonlar..Stewart da meraklı bir sakini o binaların ve de o koltukta kalması gerekiyor bir süre dinlenmesi..Zarif ve güzeller güzeli nişanlısı yanında ..O da en az kendisi kadar meraklı.Hitchcock'un vazgeçemediği sarışın başrol bayan karakteri..Akıllı,güzel,zarif..ve başlıyorsunuz merak etmeye,karakterle özdeşleşip olayları çözmeye,akıl yürütmeye..heyecanlanmaya .Hitchcock bunu her filminde o kadar iyi başarıyor ki;sizi filme dahil edebiliyor her zaman.Sanırım başarısı ve izleyiciyi &quot;gerebilmesi&quot; de buradan kaynaklı. ",Positive,False,1.0,True
+45985,"
+                      BU BiR UyaıdıR!
+arkadaşlar ben bir yanlış yaptım bu filmi izledim sizinde bu hatada bulunmanızı önlemek için bu yorumu yazmayı bir görev bildim.
+cebinizdeki para kıymetliyse bu film için heba etmeyin hatta bırakın sinemaya gitmeyi bi şekilde dvd si elinize geçerse yok edin kazara tvde denk gelirse ilerde kanalı direk kapatın.
+ya hakikaten böyle birşey olamaz yazık yazık..
+saygılar
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,val, BU BiR UyaıdıR! arkadaşlar ben bir yanlış yaptım bu filmi izledim sizinde bu hatada bulunmanızı önlemek için bu yorumu yazmayı bir görev bildim. cebinizdeki para kıymetliyse bu film için heba etmeyin hatta bırakın sinemaya gitmeyi bi şekilde dvd si elinize geçerse yok edin kazara tvde denk gelirse ilerde kanalı direk kapatın. ya hakikaten böyle birşey olamaz yazık yazık.. saygılar ,Negative,False,1.0,True
+41909,"
+                      kötü bile değil
+çok kötü
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,train, kötü bile değil çok kötü ,Negative,False,1.0,True
+41536,"
+                      ben de sex and the city deki karakterlere benzettim..özellikle saçlar ayni:] sadece renk de değil kivircik fln :} meg ryan in batisi..hep ayni..sempatik,,masum..nereye kadar..iyk!
+zaten yönetmenin ilk filmiymiş; bence son olsun 
+kadinlar adi altinda hiç erkek olmamasi da filme felsefe katmiş :]
+basit ve siradan
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,test," ben de sex and the city deki karakterlere benzettim..özellikle saçlar ayni:] sadece renk de değil kivircik fln :} meg ryan in batisi..hep ayni..sempatik,,masum..nereye kadar..iyk! zaten yönetmenin ilk filmiymiş; bence son olsun kadinlar adi altinda hiç erkek olmamasi da filme felsefe katmiş :] basit ve siradan ",Negative,False,1.0,True
+44790,"
+                      Öncelikle söylemeliyimki kesinlikle 1. filmle uzaktan yakından ilgisi yok sadece para için çekilmiş devam filmlerinden biri  liam neeson bile kurtaramamış birde türkiyedeki görsel manzara içler acısı kesinlikle uzak durun bu filmden aklınızda taken 96 ın anılarıyla yaşayın...
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,train, Öncelikle söylemeliyimki kesinlikle 1. filmle uzaktan yakından ilgisi yok sadece para için çekilmiş devam filmlerinden biri liam neeson bile kurtaramamış birde türkiyedeki görsel manzara içler acısı kesinlikle uzak durun bu filmden aklınızda taken 96 ın anılarıyla yaşayın... ,Negative,False,1.0,True
+3530,"
+                      çok eğlenceli bir filmdi.
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, çok eğlenceli bir filmdi.... ,Positive,False,1.0,True
+16355,"
+                      Sinemanın yönetmen için en büyük handikapı eğer  oskarlık bir film çekersen herkes devamında senden aynı filmi çekmeni bekler.Yorumların çoğunda 'gladyatör' geçiyor.Neden bu filme odaklanmayıp yeni bir gladyatör beklediklerini anlamış değil. Açıkçası gladyatörün devamını çekeceğine iyi ki Robin Hoodu çekmiş.***Robin Hood efsanesi klişesi vardır herkesçe bilinen,savaştan döner,Nottingam kentinde zulüm gören halk için hırsızlık yapar.Şervud ormanında Şerif adlı dallamayı hem soyar hem döver vs vsAma bu film tüm klişeleri harbiden baya güzel bi senaryoyla yıkıyor. Robin Hood efsanesinin başlangıcını anlatıyor.Magna Cartayı da araya sıkıştırıveriyorlar.Bana göre bu yılın en iyi epik filmlerinden biri olacağı muhakkak.Film ,Müslüman olanların gönlünü Haçlı Seferleri sırasında yapılan katliamı dillendirerek kazanıyor. Tabi müslüman birinin bu şekilde Robine sempati ve saygı duymaması düşünülemez. İşin ticari boyutunu teşkil etse bile bence güzel bir davranış.Keza aynı yönetmen Cennettin Krallığında da müslümanları mağdur göstermişti.Bu filmin hakkını yememek lazım,sinemadayken büyük keyif aldım.Ya bildiğimiz Robin Hood deyip burun kıvırmaya gerek yok.Verdiğim paraya fazlasıyla değdi. 9/10Bence izleyin.
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train," Sinemanın yönetmen için en büyük handikapı eğer oskarlık bir film çekersen herkes devamında senden aynı filmi çekmeni bekler.Yorumların çoğunda 'gladyatör' geçiyor.Neden bu filme odaklanmayıp yeni bir gladyatör beklediklerini anlamış değil. Açıkçası gladyatörün devamını çekeceğine iyi ki Robin Hoodu çekmiş.***Robin Hood efsanesi klişesi vardır herkesçe bilinen,savaştan döner,Nottingam kentinde zulüm gören halk için hırsızlık yapar.Şervud ormanında Şerif adlı dallamayı hem soyar hem döver vs vsAma bu film tüm klişeleri harbiden baya güzel bi senaryoyla yıkıyor. Robin Hood efsanesinin başlangıcını anlatıyor.Magna Cartayı da araya sıkıştırıveriyorlar.Bana göre bu yılın en iyi epik filmlerinden biri olacağı muhakkak.Film ,Müslüman olanların gönlünü Haçlı Seferleri sırasında yapılan katliamı dillendirerek kazanıyor. Tabi müslüman birinin bu şekilde Robine sempati ve saygı duymaması düşünülemez. İşin ticari boyutunu teşkil etse bile bence güzel bir davranış.Keza aynı yönetmen Cennettin Krallığında da müslümanları mağdur göstermişti.Bu filmin hakkını yememek lazım,sinemadayken büyük keyif aldım.Ya bildiğimiz Robin Hood deyip burun kıvırmaya gerek yok.Verdiğim paraya fazlasıyla değdi. 9/10Bence izleyin. ",Positive,False,1.000001,True
+45392,"
+                      bizzat gittim ve izledim..
+o kadar reklama yazık bence..
+filmde gülünecek yada beğenilecek tek kare yok..
+gidip paranızı çöpe atmayım
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,train, bizzat gittim ve izledim.. o kadar reklama yazık bence.. filmde gülünecek yada beğenilecek tek kare yok.. gidip paranızı çöpe atmayım ,Negative,False,1.0,True
+16409,"
+                      kendini kabul ettiren çok eğlenceli bir romantik komedi. aralarındaki samimiyet oldukça hoş ve gerçekten insanı doğru insan tanımı yapmaya zorluyor: ""kendimi onunla yaşlanırken hayal edebileceğim birisi olmalı"" derken..
+
+fakat asıl dikkat çeken acı bir yön ise çapkın bir playboy olan drew hanım kızın sevgiliciğinin onu garson olmasına rağmen yanında tutma gerekçesi.. çünkü garson olması aslında onun için sorun ama işte.. kendi açıklıyor, bu kesim için oyunun kuralları böyle değil mi gerçekte de zaten??
+
+izlenesi bir film, iyi eğlenceler.
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,val," kendini kabul ettiren çok eğlenceli bir romantik komedi. aralarındaki samimiyet oldukça hoş ve gerçekten insanı doğru insan tanımı yapmaya zorluyor: &quot;kendimi onunla yaşlanırken hayal edebileceğim birisi olmalı&quot; derken.. fakat asıl dikkat çeken acı bir yön ise çapkın bir playboy olan drew hanım kızın sevgiliciğinin onu garson olmasına rağmen yanında tutma gerekçesi.. çünkü garson olması aslında onun için sorun ama işte.. kendi açıklıyor, bu kesim için oyunun kuralları böyle değil mi gerçekte de zaten?? izlenesi bir film, iyi eğlenceler. ",Positive,False,1.0,True

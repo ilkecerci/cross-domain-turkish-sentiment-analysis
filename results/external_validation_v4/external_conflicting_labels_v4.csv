@@ -1,0 +1,185 @@
+ext_index,ext_text,ext_label,removal_reason,match_source,match_domain,match_split,match_text,match_label,label_conflict,tfidf_similarity,is_normalized_exact
+551,"
+                      cage nın neredeyse tum fılmlerı cok guzel. hayalet surucuyude  ızledım kı kesınlıkle tavsıye ederım sınemada ızlenmelı tamamen gorsel bır show, işte o fılmı evde oturupta vcd de ızlersen 55 ekran tvden gelen sesle elbettekı begenmeyeceksın dogru sartlarda ızlenmeyen fılm begenılmıyor mesela ordan kapı calar telefon gelır vs kımsenın hakkını yemeyelım... bence buda cok guzel bır fılm olucak heyecanla beklıyorum
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test," cage nın neredeyse tum fılmlerı cok guzel. hayalet surucuyude ızledım kı kesınlıkle tavsıye ederım sınemada ızlenmelı tamamen gorsel bır show, işte o fılmı evde oturupta vcd de ızlersen 55 ekran tvden gelen sesle elbettekı begenmeyeceksın dogru sartlarda ızlenmeyen fılm begenılmıyor mesela ordan kapı calar telefon gelır vs kımsenın hakkını yemeyelım... bence buda cok guzel bır fılm olucak heyecanla beklıyorum ",Negative,True,1.0,True
+966,"
+                      cem yılmazın tamamen sov yaptığı daha doğrusu yapmaya çalıştığı bir proje. bunu izlemek için sinemaya gidenlere enayi derim.ben rasgele korsanını izledim
+kesinlikle oturup 2 saat harcamaya değmez
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test, cem yılmazın tamamen sov yaptığı daha doğrusu yapmaya çalıştığı bir proje. bunu izlemek için sinemaya gidenlere enayi derim.ben rasgele korsanını izledim kesinlikle oturup 2 saat harcamaya değmez ,Negative,True,1.0,True
+4928,"
+                      Hayao Miyazaki klasiği ;))
+söylencek çok bir şey insan-makine birlikteğine karşı insan-doğa birlikteliği 
+Miyazakinin her filminde olduğu gibi yine uçuyoruz yine iyimser bir doğanın parçasıyız, üzülsek mi sevinsek mi derken içimizde bir mutlulukla bitiryor film ;))
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train," Hayao Miyazaki klasiği ;)) söylencek çok bir şey insan-makine birlikteğine karşı insan-doğa birlikteliği Miyazakinin her filminde olduğu gibi yine uçuyoruz yine iyimser bir doğanın parçasıyız, üzülsek mi sevinsek mi derken içimizde bir mutlulukla bitiryor film ;)) ",Negative,True,1.0,True
+5662,"
+                      Filmin Kitabını Okuyan ve Cnbc-Ede The Tudors dizisinde olayların akışının muhteşem bir şekilde yansıtıldığını gören biri olarak, bu film bana yetersiz geldi...
+
+Eric Bana, 8.Henry tiplemesine hiç uymamış...
+
+Sadece Kostümler güzeldi...
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test," Filmin Kitabını Okuyan ve Cnbc-Ede The Tudors dizisinde olayların akışının muhteşem bir şekilde yansıtıldığını gören biri olarak, bu film bana yetersiz geldi... Eric Bana, 8.Henry tiplemesine hiç uymamış... Sadece Kostümler güzeldi... ",Negative,True,1.0,True
+7017,"
+                      Arkadaşlar ben bu filmi ne zamandrı arıyorum fakat bulamadım bulabileceğim bi yer varmı yardım ederseniz sevinirim şimdiden tşkler
+...
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test, Arkadaşlar ben bu filmi ne zamandrı arıyorum fakat bulamadım bulabileceğim bi yer varmı yardım ederseniz sevinirim şimdiden tşkler ... ,Negative,True,1.0,True
+8614,"
+                      ben oyunu oynadım ama gende cok keyıf almadım oyunu ızlerken bıle ınsan daha zevk alır bence gereksız  bır fılm
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, ben oyunu oynadım ama gende cok keyıf almadım oyunu ızlerken bıle ınsan daha zevk alır bence gereksız bır fılm ,Negative,True,1.0,True
+8779,"
+                      harika bi komedi filmi... dörtdötlük
+        
+            ",Positive,main_near_duplicate,main_dataset,Movie Reviews,train, harika bi komedi filmi.. ,Negative,True,1.0,False
+9050,"
+                      Otomatige baglamıs..bir devam filmi..
+ilk 3 serisini ortalama olarak begedigim afterlife ile zıvanadan cıkmıs serinin 5 bolumuyle zıvananın otesıne gecmıs bır fılm..
+
+Zaten felsefık acıdan cok sey beklemedgımız fılm fantastık acıdanda tam bır hayal kırklıgı ..ozellıkle dogus sahnelerı tam bır rezıllık abıdesı ...tek tesellı sahnesı olan roys royce lu moscow sahnesı idareeder gerisi gürültü patırdı....
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, Otomatige baglamıs..bir devam filmi.. ilk 3 serisini ortalama olarak begedigim afterlife ile zıvanadan cıkmıs serinin 5 bolumuyle zıvananın otesıne gecmıs bır fılm.. Zaten felsefık acıdan cok sey beklemedgımız fılm fantastık acıdanda tam bır hayal kırklıgı ..ozellıkle dogus sahnelerı tam bır rezıllık abıdesı ...tek tesellı sahnesı olan roys royce lu moscow sahnesı idareeder gerisi gürültü patırdı.... ,Negative,True,1.0,True
+9218,"
+                      Arkadaşlar İMDB gibi puanlarınların cımbızla çekilip verildiği bir yerde 6.7 puan almış  bir filme nasıl 6.3 puan verilio anlamıorum yani her film matrix ya da yüzüklerin efendisi olamaz bence film kategorisine göre güzel bir film lütfen değişiklik olsun die yorum yapmayalım saygılar...
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,val, Arkadaşlar İMDB gibi puanlarınların cımbızla çekilip verildiği bir yerde 6.7 puan almış bir filme nasıl 6.3 puan verilio anlamıorum yani her film matrix ya da yüzüklerin efendisi olamaz bence film kategorisine göre güzel bir film lütfen değişiklik olsun die yorum yapmayalım saygılar... ,Negative,True,1.0,True
+9461,"
+, karar sizin.
+        
+            ",Negative,main_exact_and_near,main_dataset,Product Reviews,val,karar sizin ;),Positive,True,1.0,True
+10346,"
+                      Bu filmi tek anlayan heralde yönetmenin kendisi olmuştur...
+Filmde herşey bizim hayal dünyamıza bırakılmış ancak filmi izlerken o kadar çok insanın aklı karışyor ki hayal bile edemezsiniz...
+BENce vasat bir film gereksiz zaman kaybı.
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test, Bu filmi tek anlayan heralde yönetmenin kendisi olmuştur... Filmde herşey bizim hayal dünyamıza bırakılmış ancak filmi izlerken o kadar çok insanın aklı karışyor ki hayal bile edemezsiniz... BENce vasat bir film gereksiz zaman kaybı. ,Negative,True,1.0,True
+10369,"
+                      Aslında 0  verecektim ama Filmin bir teorisi var ..
+O da film de olan tek şey  zaten..
+ Zaman kaybı..
+kısacası notu 1
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test, Aslında 0 verecektim ama Filmin bir teorisi var .. O da film de olan tek şey zaten.. Zaman kaybı.. kısacası notu 1 ,Negative,True,1.0,True
+10595,"
+                      Başta yunan Mitolojisi olmak üzere tüm Mitolojilere büyük ilgim varki, belkide Hollywoodun kendi klişelerini ve aptallıklarını kullanarak Yunan Mitolojisini yağmalamasına bu kadar rahattsız olmamaın nedeni budur.Medusayı öldürmek dışında pek bir hikayesi olmayan ortalama bir kahrama olan(mitolojide öne çıkan çok daha büyük kahranmanlar var) hatta daha çok Heraklesin dedesi olarak bilinen Perseusu Olimposun kurtarıcısı, tanrılarla savaşan biri olarak resmetme çılgınlığı bir yana hayatında ne gücü nede dayanıklığıyla insanlardan pek farkı olmayan yarı tanrıların, kafalarıyla kayalar parçalanırken hafiften sarsılmaları abzürtlüğü tüydikiyor(ya en başta çok güçlüsündür, dayanıklısındır birtanrıyla kapışçak kadar yada değilsindir bir öyle bir böyle olmaz) ayrıyetten tanrılar sadece başka tanrıların güçlerinden yapılma silahlarla yaralanır, çocuğunun oyduğu saçma sapan bir bıçakla değil. Kronusu ateşten yapılmış şeytan olarak gösterme saçmalığına, kardeş geyiklerine, yüzlerce tanrı varken sadece 3-4 tanesi varmış gibi davaranmalarını hiç katmıyorum.Kısaca ilk filmden bile daha klişe daha saçma bir film var karşımızda. 
+10/3
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test," Başta yunan Mitolojisi olmak üzere tüm Mitolojilere büyük ilgim varki, belkide Hollywoodun kendi klişelerini ve aptallıklarını kullanarak Yunan Mitolojisini yağmalamasına bu kadar rahattsız olmamaın nedeni budur.Medusayı öldürmek dışında pek bir hikayesi olmayan ortalama bir kahrama olan(mitolojide öne çıkan çok daha büyük kahranmanlar var) hatta daha çok Heraklesin dedesi olarak bilinen Perseusu Olimposun kurtarıcısı, tanrılarla savaşan biri olarak resmetme çılgınlığı bir yana hayatında ne gücü nede dayanıklığıyla insanlardan pek farkı olmayan yarı tanrıların, kafalarıyla kayalar parçalanırken hafiften sarsılmaları abzürtlüğü tüydikiyor(ya en başta çok güçlüsündür, dayanıklısındır birtanrıyla kapışçak kadar yada değilsindir bir öyle bir böyle olmaz) ayrıyetten tanrılar sadece başka tanrıların güçlerinden yapılma silahlarla yaralanır, çocuğunun oyduğu saçma sapan bir bıçakla değil. Kronusu ateşten yapılmış şeytan olarak gösterme saçmalığına, kardeş geyiklerine, yüzlerce tanrı varken sadece 3-4 tanesi varmış gibi davaranmalarını hiç katmıyorum.Kısaca ilk filmden bile daha klişe daha saçma bir film var karşımızda. 10/3 ",Negative,True,1.0,True
+10981,"
+                      merhaba...film hakkında birkaç ayrıntı için yorumlara göz atarak elde edeceğimiz kocaman bir sıfır.
+barbar oldup olmadıkları ile değil,filmle ilgili düşünceleriniz varsa lütfen...
+oyunculuk,müzik,sahnelerin etkileyeceği...
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train," merhaba...film hakkında birkaç ayrıntı için yorumlara göz atarak elde edeceğimiz kocaman bir sıfır. barbar oldup olmadıkları ile değil,filmle ilgili düşünceleriniz varsa lütfen... oyunculuk,müzik,sahnelerin etkileyeceği... ",Negative,True,1.0,True
+12030,"
+                      Saçma bir kitabın saçma bir konusunun saçma bir filmi, saçma dememin sebebi de kesinlikle fantastik olması değil, çok kaliteli fantastik filmler de yapılıyor, saçma olmasının tek nedeni konunun kendi anlattığı bütünlükle çelişiyor olması, yani kendi kendini yalancı çıkarıyor,  bu tutarsızlıkları tek tek anlatmıyacağım fakat zaten çocukların zorla kaçırılıp birbirini öldürmesi için zorlanması ve bunu da güle oynaya izleyen bir eğlence kültürü daha en baştan tam bir mantıksızlık nedenidir, buna çareleri yokmuş gibi izin veren şehirler ve çocuklarının alınmasına seyirci kalanlarsa ayrı bir saçmalıktır, çünkü insanın en değerli varlıklarıdır çocukları, hangi ülke hangi devir ve hangi düzen olursa olsun bu tabiatin genel kanunudur ve değişmez, hayvanlarda bile vardır çünkü bu koruma içgüdüsü, hiçbir canlı çocuklarının elinden alınıp eğlence olsun diye öldürülmesine seyirci kalmaz, hayatları pahasına bile olsa!
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train," Saçma bir kitabın saçma bir konusunun saçma bir filmi, saçma dememin sebebi de kesinlikle fantastik olması değil, çok kaliteli fantastik filmler de yapılıyor, saçma olmasının tek nedeni konunun kendi anlattığı bütünlükle çelişiyor olması, yani kendi kendini yalancı çıkarıyor, bu tutarsızlıkları tek tek anlatmıyacağım fakat zaten çocukların zorla kaçırılıp birbirini öldürmesi için zorlanması ve bunu da güle oynaya izleyen bir eğlence kültürü daha en baştan tam bir mantıksızlık nedenidir, buna çareleri yokmuş gibi izin veren şehirler ve çocuklarının alınmasına seyirci kalanlarsa ayrı bir saçmalıktır, çünkü insanın en değerli varlıklarıdır çocukları, hangi ülke hangi devir ve hangi düzen olursa olsun bu tabiatin genel kanunudur ve değişmez, hayvanlarda bile vardır çünkü bu koruma içgüdüsü, hiçbir canlı çocuklarının elinden alınıp eğlence olsun diye öldürülmesine seyirci kalmaz, hayatları pahasına bile olsa! ",Negative,True,1.0,True
+12032,"
+                      çok kötü fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        
+            ",Positive,main_near_duplicate,main_dataset,Movie Reviews,train, çok kötü ,Negative,True,1.0,False
+12265,"
+                      Filme sinemasal anlamda bir önyargı ve minumum bir beklentiyle gitsemde, beni şaşırtan bir izlenimle ayrıldım. Bir başyapıt değil elbette fakat kötü de değil. Afganistan hikayesinde Zehra karakteri oyunculukta sınıfda kalıyor ayrıca bu bölüm en zayıf halka filmdeki, yinede filmden sonra insanın Afganistana infakta bulunası geliyor :D 
+Türk filmlerinde hikaye ne zaman yurt dışında geçse macera filmide olsa drama da olsa komik sahneler olur, sinema tarihimiz bu beceriksizliğimizin örnekleri ile doludur. İlk kez bir Türk filminde Yurtdışı sahneleri bu kadar başarılı cekildiğine şait oluyorum. 
+Bu filmi; dünyadaki ilk siyasi, propaganda içerikli, ideolojik bir yapıt zanneden ve Negatif yorum yapan arkadaşlar, dünyadan bi-haber bir kitlenin var olduğu gerceği yüzleştirdi beni. Daha gecen günlerde ARGO filmi oscar töreni vardı. Her film patlamış mısır ve cola ile geciştirelecek hikayeler barındırmaz. Bazı filmlerin birşeyler anlatma derdi vardır. Tüm dünyada bu böyledir sinema tarihine adını yazdırmış siyasi, ideolojik filmler vardır.  
+Birde son olarak bir filmi izlemeden oturup yorum yazanlar üstelik bazılarının ilk beyazperde yorumu olması bu insanlardaki kin nefret haset duygularının bu kadar baskın olması, bu ve bunun gibi filmlere güzel ülkemde ne kadar da ihtiyaç olduğunu bana bir kez daha gösterdi.
+        
+            ",Negative,main_exact_and_near,main_dataset,Movie Reviews,train," Filme sinemasal anlamda bir önyargı ve minumum bir beklentiyle gitsemde, beni şaşırtan bir izlenimle ayrıldım. Bir başyapıt değil elbette fakat kötü de değil. Afganistan hikayesinde Zehra karakteri oyunculukta sınıfda kalıyor ayrıca bu bölüm en zayıf halka filmdeki, yinede filmden sonra insanın Afganistana infakta bulunası geliyor :D Türk filmlerinde hikaye ne zaman yurt dışında geçse macera filmide olsa drama da olsa komik sahneler olur, sinema tarihimiz bu beceriksizliğimizin örnekleri ile doludur. İlk kez bir Türk filminde Yurtdışı sahneleri bu kadar başarılı cekildiğine şait oluyorum. Bu filmi; dünyadaki ilk siyasi, propaganda içerikli, ideolojik bir yapıt zanneden ve Negatif yorum yapan arkadaşlar, dünyadan bi-haber bir kitlenin var olduğu gerceği yüzleştirdi beni. Daha gecen günlerde ARGO filmi oscar töreni vardı. Her film patlamış mısır ve cola ile geciştirelecek hikayeler barındırmaz. Bazı filmlerin birşeyler anlatma derdi vardır. Tüm dünyada bu böyledir sinema tarihine adını yazdırmış siyasi, ideolojik filmler vardır. Birde son olarak bir filmi izlemeden oturup yorum yazanlar üstelik bazılarının ilk beyazperde yorumu olması bu insanlardaki kin nefret haset duygularının bu kadar baskın olması, bu ve bunun gibi filmlere güzel ülkemde ne kadar da ihtiyaç olduğunu bana bir kez daha gösterdi. ",Positive,True,1.0,True
+13766,"
+                      Filmi az önce televizyondan izledim.Kasaba filmindeki kısır senaryodan sonra, o filmi nasıl çektiğini senaryo haline getirip bir kısır döngü yaratmayı başarmış NBC.
+Elimden geleni yaptım ama filmi başarılı bulamadım. Aldığı ödülleri görünce anladım ki jüriler çok daha fazla çaba sarfetmişler...
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test," Filmi az önce televizyondan izledim.Kasaba filmindeki kısır senaryodan sonra, o filmi nasıl çektiğini senaryo haline getirip bir kısır döngü yaratmayı başarmış NBC. Elimden geleni yaptım ama filmi başarılı bulamadım. Aldığı ödülleri görünce anladım ki jüriler çok daha fazla çaba sarfetmişler... ",Negative,True,1.0,True
+19930,"
+                      salona gırdıgımde salon 100/70 doluydu 10 dk snra 100/30 kaldık ve ben salondan 15dk da  cıktıgımda 5 kişi kalıstı muzikal sevmeyenler girmesin
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, salona gırdıgımde salon 100/70 doluydu 10 dk snra 100/30 kaldık ve ben salondan 15dk da cıktıgımda 5 kişi kalıstı muzikal sevmeyenler girmesin ,Negative,True,1.0,True
+25492,"
+                      gerçekten   müthiş  bir  film.Oyuncular filmin hakkını  fazla  fazla  vermişler.İzlemekten  bıkıp  usanmıyacağım  bir filmdir  kendileriii.
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, gerçekten müthiş bir film.Oyuncular filmin hakkını fazla fazla vermişler.İzlemekten bıkıp usanmıyacağım bir filmdir kendileriii. ,Negative,True,1.0,True
+26271,"
+                      film nash in hayatını tam anlamıyla yansıtamamış fikrine katılıyorum. çünkü tam anlamıyla yansıtmış olsaydı herhalde hiçbirimiz filmin sonunda duygulanmazdık. örneğin  nash in yahudi karşıtlığı filmde yansıtılmamış. ayrıca nash in bir erkekle ilişkisinin olduğu da bilinmesine rağmen bunlara girilmemiş. tam anlamıyla nash bizlere sempatik gösterilmeye çalışılmış. buna tam anlamıyla katılmadığım için filmin objektif olduğunu düşünmüyorum.
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, film nash in hayatını tam anlamıyla yansıtamamış fikrine katılıyorum. çünkü tam anlamıyla yansıtmış olsaydı herhalde hiçbirimiz filmin sonunda duygulanmazdık. örneğin nash in yahudi karşıtlığı filmde yansıtılmamış. ayrıca nash in bir erkekle ilişkisinin olduğu da bilinmesine rağmen bunlara girilmemiş. tam anlamıyla nash bizlere sempatik gösterilmeye çalışılmış. buna tam anlamıyla katılmadığım için filmin objektif olduğunu düşünmüyorum. ,Negative,True,1.0,True
+26296,"
+                      Türk sinema tarihinin en kaliteli ilk 3 filminden biri. Türk sinemasının Er Ryan'ı diyebilirim bu film için. Yani Hollywood ta Er Ryan ne ise bizim sinemamız için de bu filmin değeri odur. 
+
+Savaş sahneleri, silahların kullanımı ve çatışmalar her türlü hepsi çok gerçekçi ve hayatın içinden. Duyguyu olduğu gibi size aktarıyor. Filmden çıkıp hemen askerliğe gidesi geliyor insanın. Özellikle insani duyguları çok güzel veriyor film. O mücadelenin içindeki insanların hangi duygulara sahip olabileceğini bizkere gösteren, hangi şartlarda eğitildiklerini gösteren bir film. Bize onşarında duyguları olan birer insan olduğunu, makine olmadıklarını da gösteriyor. İstediğiniz kadar eğitilin, istediğiniz kadar savaşa girin korku hiçbir zaman eksik olmaz. 
+
+Bu film Türk sineması için bir basamak olabilir. Zira böyle yapımlar yapılır ve rağbet görürse, yönetmenler de böyle kaliteli işlere yönelebişir. Ama basit basit komedi ve korku, aşk filmlerine olan ilginin yarısını bile alamazsa tabiki adamlarda istek olmuyor. Çok şükür ki film iyi gişe yaptı ve yapıyor. Bu bakımdan sevindim ve IMDb puanını gördükçe bir milliyetçiliğim kabrıyor. Az daha zorlanırsa belki Top250 ye bile sokabiliriz. O zaman işte asıl amacını gerçekleştirmiş ve dünyada izlenebilir hale gelmiş olur.
+
+Çağlar Ertuğrul, Ufuk Bayraktar ve Murat Serezli çok iyiydiler. Zaten Çağlar ve Ufuk ilk filmden de biliyoruz nasıl bir ikili olduklarını. Lakin Murat Serezli gerçek anlamda başarılı bir oyunculuk çıkarmış. Yönetmenden Alper Çağlar dan daha gazla film bekliyoruz artık. Çıtayı çok yğkseltti. Bundan sonra beklenti de yüksek olacak. Bizim askerlikle alakalı çok himayemiz var. Yeterki birileri çıkıp film yapmaya karar versin. Yönetmen bir yerden girdi hadi bakalım. Bunun üçü de dördü de olur. Olmadı farklı bir ekiple farklı bir hikaye olur. Ama denenmeli. Artık kitlesi de oluştu zaten. Şu bütçeyle bunu çektiyse adama biraz imkan verilse demek ki neleri çekecek. sonuç olarak iyi seyirler...
+        
+            ",Positive,internal_near_duplicate,external_internal,External Validation,external_row_26290,"
+                      Türk sinema tarihinin en kaliteli ilk 3 filminden biri. Türk sinemasının Er Ryan'ı diyebilirim bu film için. Yani Hollywood ta Er Ryan ne ise bizim sinemamız için de bu filmin değeri odur. 
+
+Savaş sahneleri, silahların kullanımı ve çatışmalar her türlü hepsi çok gerçekçi ve hayatın içinden. Duyguyu olduğu gibi size aktarıyor. Filmden çıkıp hemen askerliğe gidesi geliyor insanın. Özellikle insani duyguları çok güzel veriyor film. O mücadelenin içindeki insanların hangi duygulara sahip olabileceğini bizkere gösteren, hangi şartlarda eğitildiklerini gösteren bir film. Bize onşarında duyguları olan birer insan olduğunu, makine olmadıklarını da gösteriyor. İstediğiniz kadar eğitilin, istediğiniz kadar savaşa girin korku hiçbir zaman eksik olmaz. 
+
+Bu film Türk sineması için bir basamak olabilir. Zira böyle yapımlar yapılır ve rağbet görürse, yönetmenler de böyle kaliteli işlere yönelebişir. Ama basit basit komedi ve korku, aşk filmlerine olan ilginin yarısını bile alamazsa tabiki adamlarda istek olmuyor. Çok şükür ki film iyi gişe yaptı ve yapıyor. Bu bakımdan sevindim ve IMDb puanını gördükçe bir milliyetçiliğim kabrıyor. Az daha zorlanırsa belki Top250 ye bile sokabiliriz. O zaman işte asıl amacını gerçekleştirmiş ve dünyada izlenebilir hale gelmiş olur.
+
+Çağlar Ertuğrul, Ufuk Bayraktar ve Murat Serezli çok iyiydiler. Zaten Çağlar ve Ufuk ilk filmden de biliyoruz nasıl bir ikili olduklarını. Lakin Murat Serezli gerçek anlamda başarılı bir oyunculuk çıkarmış. Yönetmenden Alper Çağlar dan daha gazla film bekliyoruz artık. Çıtayı çok yğkseltti. Bundan sonra beklenti de yüksek olacak. Bizim askerlikle alakalı çok himayemiz var. Yeterki birileri çıkıp film yapmaya karar versin. Yönetmen bir yerden girdi hadi bakalım. Bunun üçü de dördü de olur. Olmadı farklı bir ekiple farklı bir hikaye olur. Ama denenmeli. Artık kitlesi de oluştu zaten. Şu bütçeyle bunu çektiyse adama biraz imkan verilse demek ki neleri çekecek.
+
+Gidin sinemada izleyin ve destekleyin. IMDb de 10 puan vermeyi unutmayalım gençler. İyi seyirler... ( Criticker: 74/100 , IMDb: Normalde 7 ama milleyetçilik duygularıyla 10 puan verdim. )
+        
+            ",Negative,True,0.972632,False
+27841,"
+                      ""Beş vakit"" gibi harika bir film yazıp yöneten reha erdem, nasıl olur da bu kadar boş bir film çeker şaşırdım doğrusu.. kendisini beş vakit filmiyle hatırlamak istiyorum.. kosmos gibi berbat bir filmle değil.. kosmos 2/10
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,test," &quot;Beş vakit&quot; gibi harika bir film yazıp yöneten reha erdem, nasıl olur da bu kadar boş bir film çeker şaşırdım doğrusu.. kendisini beş vakit filmiyle hatırlamak istiyorum.. kosmos gibi berbat bir filmle değil.. kosmos 2/10 ",Negative,True,1.0,True
+32692,"
+                      çok güzel bi film izlemenizi tavsiye ederim.
+        
+            ",Positive,main_near_duplicate,main_dataset,Movie Reviews,test, güzel bi film..izlemenizi tavsiye ederim :)) ,Negative,True,0.968977,False
+35138,"
+                      teşekkürler can dündar...
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, teşekkürler Can Dündar.... ,Negative,True,1.0,True
+36927,"
+süper süper süper süper
+        
+            ",Negative,main_near_duplicate,main_dataset,Product Reviews,train,süper süper,Positive,True,0.983197,False
+37604,"
+                      Hayal kırıklığı mı desem ? Bilemiyorum..Bu filme gitmeden önce hayalimdeki periyi ve dahi tozu! bulacağımı ummuştum. 
+Filmde ortalık toz duman olmuş toz.. Hayalimdeki peri! tozlanmış.. Peri yoz, gözlerimde toz.. Yönetmen ülkeye yabancı, adeta bir metaformoz !... Bilmez misin bu milletin perisi masumdur, kondurmaz ona tek bir toz.. mistizm dozu bir garip, Peri tozunda, manevi değerler ise edilmiş yoz..
+Bize yabancı, belki.. 
+Ancaak, peri tozu özgün bir film 
+Peri zaten bizden biri ! 
+Silemeyiz hayatımızdan tozu, kiri !!  
+Başarmak için zoru..
+İnanmaktır başarmanın bir yolu..
+İşte o an lazım olur..
+Herkese Peri tozu..
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train," Hayal kırıklığı mı desem ? Bilemiyorum..Bu filme gitmeden önce hayalimdeki periyi ve dahi tozu! bulacağımı ummuştum. Filmde ortalık toz duman olmuş toz.. Hayalimdeki peri! tozlanmış.. Peri yoz, gözlerimde toz.. Yönetmen ülkeye yabancı, adeta bir metaformoz !... Bilmez misin bu milletin perisi masumdur, kondurmaz ona tek bir toz.. mistizm dozu bir garip, Peri tozunda, manevi değerler ise edilmiş yoz.. Bize yabancı, belki.. Ancaak, peri tozu özgün bir film Peri zaten bizden biri ! Silemeyiz hayatımızdan tozu, kiri !! Başarmak için zoru.. İnanmaktır başarmanın bir yolu.. İşte o an lazım olur.. Herkese Peri tozu.. ",Negative,True,1.0,True
+39700,"
+                      tek kelimeyle kötü
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, Tek kelimeyle : KÖTÜ... ,Negative,True,1.0,True
+40275,"
+                      kesinlikle hayal kırıklığı:( güzel bi aşk hikayesi izleriz  diye gittik ama çok sıkıldık.fragmandan bambaşka bişey çıktı,ben ""Notebook""gibi bi aşk filmi bekliyordum, bence dostluk,aile ilişkilerinide anlatmakta başarısız olmuş,parça parça olmuş herşey tam bi olaya kendini kaptırırken başka bi olaya geçiliyo.çok üstün filmler  var bence abartmışlar  yorum yapanlar.
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train," kesinlikle hayal kırıklığı:( güzel bi aşk hikayesi izleriz diye gittik ama çok sıkıldık.fragmandan bambaşka bişey çıktı,ben &quot;Notebook&quot;gibi bi aşk filmi bekliyordum, bence dostluk,aile ilişkilerinide anlatmakta başarısız olmuş,parça parça olmuş herşey tam bi olaya kendini kaptırırken başka bi olaya geçiliyo.çok üstün filmler var bence abartmışlar yorum yapanlar. ",Negative,True,1.0,True
+44896,"
+                      ben   gittim  sinemada  izledim eski  hababamların tadını  bulamadım   bu  filmde  okadar komik liklerde yoktu  idare eder  yinede  en iyisi   amerikanların   filmleri
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, ben gittim sinemada izledim eski hababamların tadını bulamadım bu filmde okadar komik liklerde yoktu idare eder yinede en iyisi amerikanların filmleri ,Negative,True,1.0,True
+45201,"
+                      Yazıklar Olsun....
+        
+            ",Negative,main_exact_and_near,main_dataset,Tweets,train,Yazıklar olsun,Positive,True,1.0,True
+45815,"
+                      film  vasatinda altinda korku filmi yapacaksan onun içine komedi katmiyacaksın çok iyi birşeyler bekliyordum ama hayal kırıklığına uğradim açıkacasi bunun yerine HalKAni N Japon versiyonunu öneririm
+        
+            ",Positive,main_exact_and_near,main_dataset,Movie Reviews,train, film vasatinda altinda korku filmi yapacaksan onun içine komedi katmiyacaksın çok iyi birşeyler bekliyordum ama hayal kırıklığına uğradim açıkacasi bunun yerine HalKAni N Japon versiyonunu öneririm ,Negative,True,1.0,True
+46121,"
+[spoiler][/spoile
+        
+            ",Negative,internal_near_duplicate,external_internal,External Validation,external_row_29449,"
+[spoiler]
+        
+            ",Positive,True,1.0,False
