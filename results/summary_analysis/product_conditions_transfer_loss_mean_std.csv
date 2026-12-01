@@ -1,0 +1,5 @@
+Training condition,Movie Reviews,Hotel Reviews,Tweets
+natural,0.109 ± 0.011,0.060 ± 0.002,0.356 ± 0.034
+weighted,0.097 ± 0.027,0.054 ± 0.017,0.330 ± 0.025
+balanced,0.035 ± 0.001,0.030 ± 0.004,0.271 ± 0.028
+sizematched,0.108 ± 0.007,0.067 ± 0.010,0.308 ± 0.032
