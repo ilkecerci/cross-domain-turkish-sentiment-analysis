@@ -1,0 +1,10 @@
+{
+  "eval_loss": 0.20889346301555634,
+  "eval_accuracy": 0.9460830358820214,
+  "eval_precision": 0.9462156303051201,
+  "eval_recall": 0.9460912821433693,
+  "eval_macro_f1": 0.9460796789842361,
+  "eval_f1_movie_reviews": 0.9460796789842361,
+  "eval_mean_source_f1": 0.9460796789842361,
+  "best_checkpoint": "../checkpoints/berturk_movie_reviews_natural_seed123\\checkpoint-4658"
+}
