@@ -1,0 +1,38 @@
+{
+  "v3_row_count": 48383,
+  "removed_row_count": 2223,
+  "v4_1_row_count": 46160,
+  "v4_1_md5": "3155c9efbf6087fb05cbdb912f72f980",
+  "v4_md5_unchanged": "adc3dd4983d321a7616a66c113cb690c",
+  "keep_ext_indices": [
+    8930,
+    26852,
+    45064,
+    5016,
+    11656,
+    24249,
+    25096,
+    30144,
+    39652
+  ],
+  "internal_conflict_group_indices": [
+    9239,
+    22642,
+    26290,
+    26296,
+    29449,
+    36927,
+    46121
+  ],
+  "removal_reason_counts": {
+    "main_exact_and_near": 2090,
+    "main_near_duplicate": 71,
+    "internal_exact_duplicate": 32,
+    "internal_near_duplicate": 26,
+    "internal_conflict_group_member": 4
+  },
+  "v4_1_label_counts": {
+    "Positive": 39217,
+    "Negative": 6943
+  }
+}
