@@ -1,0 +1,14 @@
+val_domain,match_type,same_domain,overlap_count,conflicting_labels,short_text_count
+Hotel Reviews,exact,False,3,0,3
+Hotel Reviews,exact,True,6,0,6
+Hotel Reviews,near,True,8,0,1
+Movie Reviews,exact,False,7,0,4
+Movie Reviews,exact,True,21,1,14
+Movie Reviews,near,False,4,0,3
+Movie Reviews,near,True,13,0,4
+Product Reviews,exact,False,8,0,8
+Product Reviews,exact,True,397,12,199
+Product Reviews,near,True,116,2,25
+Tweets,exact,False,1,0,1
+Tweets,exact,True,10,1,4
+Tweets,near,True,22,3,5

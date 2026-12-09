@@ -1,0 +1,9 @@
+Domain,label,total_test,excluded_count,exact_match_count,near_match_count,excluded_short_text_count,excluded_numeric_only_count,excluded_pct,clean_count
+Hotel Reviews,Negative,1127,25,1,24,0,0,2.22,1102
+Hotel Reviews,Positive,1105,17,11,6,11,0,1.54,1088
+Movie Reviews,Negative,5329,27,18,9,17,0,0.51,5302
+Movie Reviews,Positive,5317,50,35,15,28,0,0.94,5267
+Product Reviews,Negative,2957,34,25,9,26,0,1.15,2923
+Product Reviews,Positive,43851,997,765,232,443,0,2.27,42854
+Tweets,Negative,993,27,11,16,8,0,2.72,966
+Tweets,Positive,1217,15,4,11,0,0,1.23,1202

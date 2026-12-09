@@ -1,0 +1,21 @@
+sample_id,Domain,label,exact_match,near_match,short_text,numeric_only,raw_tfidf_sim,test_text,matched_text
+3772d493511645ec,Product Reviews,Positive,True,False,True,False,1.0,süperr,süperr 
+527a9dfd5ff3a365,Tweets,Negative,True,False,True,False,1.0,seni öldürürüm,Seni öldürürüm jojukk 
+418fe7161484e6be,Product Reviews,Positive,True,False,True,False,1.0,-- ler ,ler 
+9685b27d74786193,Product Reviews,Positive,True,False,True,False,1.0000001,tavsiye ederim .....,3-tavsiye ederim
+96c0d9c2fa77e8fa,Product Reviews,Positive,True,False,True,False,1.0,32 gb hafiza,32 gb hafıza
+cf211f8c9365c9d6,Tweets,Negative,False,True,True,False,1.0,Geber piiç,Sindiremedinse hasettinden geber
+5bcf3bab221862df,Product Reviews,Negative,False,True,True,False,1.0,çok basit, çok basit olmamışşş10/3 
+a3078084e5aafaf8,Product Reviews,Positive,True,False,True,False,1.0,mükemmel ürün,mükemmel ürün.
+139e1ce6fa98c9bf,Product Reviews,Positive,True,False,True,False,1.0,çok güzel.. ,Çok güzel 
+75da9a593a6d75a4,Movie Reviews,Positive,False,True,True,False,0.9122119, Söze ne hacet ? ,fazla söze ne hacet
+7d7f74a3102ce9b8,Product Reviews,Positive,True,False,True,False,1.0,ürünler  güzel teşekkürler ,ürünler güzel .teşekkürler.....
+dc6e1ebc78dc1ad4,Product Reviews,Positive,True,False,True,False,1.0,tşk.,tşk
+56eaaa7862aa079c,Product Reviews,Positive,True,False,True,False,1.0,bence gayet iyi ,bence gayet iyi.
+d0543e73c6273c98,Product Reviews,Positive,True,False,True,False,1.0,kesınlıkle tavsıye ederım,kesinlikle tavsiye ederim
+03443b07c710b4a8,Product Reviews,Positive,True,False,True,False,0.99999994,güzel ve kullanışlı ,güzel ve kullanışlı
+425e44440d52d3a9,Product Reviews,Positive,True,False,True,False,1.0,-çok pratik,çok pratik
+a642d5e1ff2e1c1f,Product Reviews,Positive,True,False,True,False,1.0,eksileri.,eksileri :
+a328c99c178b2e5a,Product Reviews,Positive,True,False,True,False,1.0,iyi ki almışım,iyi ki almışım.
+7127433dd0c18ef3,Product Reviews,Negative,True,False,True,False,1.0,i̇dare eder. ,i̇dare eder..
+c5572c91fb73d5ff,Product Reviews,Positive,False,True,True,False,0.92360854,süper tskrler,tskrler h.b.

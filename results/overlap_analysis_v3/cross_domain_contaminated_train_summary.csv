@@ -1,0 +1,5 @@
+Domain,total_train,contaminated_train,contaminated_pct,remaining_train
+Hotel Reviews,7812,24,0.31,7788
+Movie Reviews,37261,61,0.16,37200
+Product Reviews,163823,87,0.05,163736
+Tweets,7735,10,0.13,7725
