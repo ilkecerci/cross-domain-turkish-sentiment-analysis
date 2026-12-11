@@ -1,0 +1,74 @@
+{
+  "model": "berturk",
+  "source": "Movie Reviews + Product Reviews + Tweets",
+  "target_holdout": "Hotel Reviews",
+  "mode": "L2",
+  "seed": 123,
+  "sampling_seed": 42,
+  "dataset_version": "V3",
+  "sources": [
+    "Movie Reviews",
+    "Product Reviews",
+    "Tweets"
+  ],
+  "model_name": "dbmdz/bert-base-turkish-cased",
+  "max_length": 256,
+  "batch_size": 16,
+  "effective_batch_size": 16,
+  "checkpoint_metric": "mean_source_f1",
+  "n_train": 6000,
+  "n_val": 29831,
+  "train_class_distribution": {
+    "Negative": 3000,
+    "Positive": 3000
+  },
+  "train_domain_distribution": {
+    "Product Reviews": 4708,
+    "Movie Reviews": 1070,
+    "Tweets": 222
+  },
+  "train_domain_class_distribution": {
+    "Movie Reviews | Negative": 535,
+    "Movie Reviews | Positive": 535,
+    "Product Reviews | Negative": 2354,
+    "Product Reviews | Positive": 2354,
+    "Tweets | Negative": 111,
+    "Tweets | Positive": 111
+  },
+  "n_excluded_contaminated": 158,
+  "class_weights": null,
+  "optimizer_steps": 1125,
+  "train_runtime_sec": 451.6459,
+  "wall_time_sec": 452.4404048919678,
+  "resumed": false,
+  "datasets": {
+    "train": {
+      "file": "train_4domain_natural_v3.csv",
+      "bytes": 58550545,
+      "rows": 216631,
+      "md5": "ce403e19c3c15cc35d291d8bdfa11cbc"
+    },
+    "val": {
+      "file": "val_4domain_natural_v3.csv",
+      "bytes": 8344800,
+      "rows": 30947,
+      "md5": "d0db5b10d365eda1cfdc0127cdcb238a"
+    },
+    "test": {
+      "file": "test_4domain_natural_v3.csv",
+      "bytes": 16702026,
+      "rows": 61896,
+      "md5": "75b916c7eccd86b9bffec7933db32a51"
+    },
+    "train_balanced": {
+      "file": "train_4domain_balanced_v3.csv",
+      "bytes": 22987382,
+      "rows": 72598,
+      "md5": "a8b82308c24038236d80ebbfb7cf1664"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.23.0",
+  "python": "3.11.18"
+}

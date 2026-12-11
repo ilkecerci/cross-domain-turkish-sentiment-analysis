@@ -1,0 +1,12 @@
+{
+  "eval_loss": 0.17426885664463043,
+  "eval_accuracy": 0.9653840149859507,
+  "eval_precision": 0.9174961040316747,
+  "eval_recall": 0.8821120347145928,
+  "eval_macro_f1": 0.8987924963478826,
+  "eval_f1_product_reviews": 0.8511610361023785,
+  "eval_f1_hotel_reviews": 0.9758064321874336,
+  "eval_f1_tweets": 0.908856658330419,
+  "eval_mean_source_f1": 0.9119413755400769,
+  "best_checkpoint": "../checkpoints/berturk_lodo_movie_reviews_L1_seed123\\checkpoint-33612"
+}

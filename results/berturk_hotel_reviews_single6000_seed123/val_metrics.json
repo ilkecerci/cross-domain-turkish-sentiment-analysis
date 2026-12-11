@@ -1,0 +1,10 @@
+{
+  "eval_loss": 0.10146374255418777,
+  "eval_accuracy": 0.9758064516129032,
+  "eval_precision": 0.9757912993207112,
+  "eval_recall": 0.9758325624421832,
+  "eval_macro_f1": 0.9758048780487805,
+  "eval_f1_hotel_reviews": 0.9758048780487805,
+  "eval_mean_source_f1": 0.9758048780487805,
+  "best_checkpoint": "../checkpoints/berturk_hotel_reviews_single6000_seed123\\checkpoint-1125"
+}

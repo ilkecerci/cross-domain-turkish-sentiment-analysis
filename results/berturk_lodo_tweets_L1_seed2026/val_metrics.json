@@ -1,0 +1,12 @@
+{
+  "eval_loss": 0.12738482654094696,
+  "eval_accuracy": 0.9656189263454192,
+  "eval_precision": 0.9533415415431864,
+  "eval_recall": 0.9142198695788493,
+  "eval_macro_f1": 0.9324081844798153,
+  "eval_f1_product_reviews": 0.8533773134535902,
+  "eval_f1_movie_reviews": 0.9464367142004468,
+  "eval_f1_hotel_reviews": 0.9793906644559619,
+  "eval_mean_source_f1": 0.9264015640366664,
+  "best_checkpoint": "../checkpoints/berturk_lodo_tweets_L1_seed2026\\checkpoint-26092"
+}

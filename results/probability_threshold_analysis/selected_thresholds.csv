@@ -1,0 +1,74 @@
+run,source,mode,seed,sampling_seed,lodo,threshold,val_metric_at_0.5,val_metric_at_threshold
+berturk_hotel_reviews_natural_seed123,Hotel Reviews,natural,123,,False,0.96,0.9766998149861239,0.9802804050580858
+berturk_hotel_reviews_natural_seed2026,Hotel Reviews,natural,2026,,False,0.88,0.9749103136853126,0.978491238777444
+berturk_hotel_reviews_natural_seed42,Hotel Reviews,natural,42,,False,0.52,0.9811761304080673,0.9820718859540616
+berturk_hotel_reviews_single6000_seed123,Hotel Reviews,single6000,123,42.0,False,0.78,0.9758048780487805,0.9793869571187996
+berturk_hotel_reviews_single6000_seed2026,Hotel Reviews,single6000,2026,42.0,False,0.98,0.9775976849335197,0.9802804050580858
+berturk_hotel_reviews_single6000_seed42,Hotel Reviews,single6000,42,42.0,False,0.54,0.9784877146088209,0.9793833809231214
+berturk_lodo_hotel_reviews_L1_seed123,Movie Reviews + Product Reviews + Tweets,L1,123,,True,0.18,0.9047185257111309,0.905911983379991
+berturk_lodo_hotel_reviews_L1_seed2026,Movie Reviews + Product Reviews + Tweets,L1,2026,,True,0.4,0.9001474874774392,0.9008016698651945
+berturk_lodo_hotel_reviews_L1_seed42,Movie Reviews + Product Reviews + Tweets,L1,42,,True,0.81,0.8997336441378617,0.9008432333263888
+berturk_lodo_hotel_reviews_L2_seed123,Movie Reviews + Product Reviews + Tweets,L2,123,42.0,True,0.03,0.786622124948225,0.816346820230553
+berturk_lodo_hotel_reviews_L2_seed2026,Movie Reviews + Product Reviews + Tweets,L2,2026,42.0,True,0.05,0.7986344240632478,0.820577618116504
+berturk_lodo_hotel_reviews_L2_seed42,Movie Reviews + Product Reviews + Tweets,L2,42,42.0,True,0.15,0.8069211966728354,0.8273562340063664
+berturk_lodo_hotel_reviews_L3_seed123,Movie Reviews + Product Reviews + Tweets,L3,123,42.0,True,0.03,0.8390554405446023,0.8523084425740026
+berturk_lodo_hotel_reviews_L3_seed2026,Movie Reviews + Product Reviews + Tweets,L3,2026,42.0,True,0.04,0.8395177149672125,0.8520593887264657
+berturk_lodo_hotel_reviews_L3_seed42,Movie Reviews + Product Reviews + Tweets,L3,42,42.0,True,0.26,0.8380920958322594,0.8495026561599458
+berturk_lodo_movie_reviews_L1_seed123,Product Reviews + Hotel Reviews + Tweets,L1,123,,True,0.87,0.9119413755400769,0.9126529906919348
+berturk_lodo_movie_reviews_L1_seed2026,Product Reviews + Hotel Reviews + Tweets,L1,2026,,True,0.91,0.9136574649380337,0.9154813736253623
+berturk_lodo_movie_reviews_L1_seed42,Product Reviews + Hotel Reviews + Tweets,L1,42,,True,0.54,0.9165218056228085,0.9169996573480965
+berturk_lodo_movie_reviews_L2_seed123,Product Reviews + Hotel Reviews + Tweets,L2,123,42.0,True,0.12,0.8251575525005147,0.8456478842486422
+berturk_lodo_movie_reviews_L2_seed2026,Product Reviews + Hotel Reviews + Tweets,L2,2026,42.0,True,0.05,0.8261965693096,0.8450729491893907
+berturk_lodo_movie_reviews_L2_seed42,Product Reviews + Hotel Reviews + Tweets,L2,42,42.0,True,0.19,0.8261438632872059,0.8372201222059941
+berturk_lodo_movie_reviews_L3_seed123,Product Reviews + Hotel Reviews + Tweets,L3,123,42.0,True,0.14,0.8637453501158162,0.878551608827292
+berturk_lodo_movie_reviews_L3_seed2026,Product Reviews + Hotel Reviews + Tweets,L3,2026,42.0,True,0.05,0.8599537432800811,0.8720596956718006
+berturk_lodo_movie_reviews_L3_seed42,Product Reviews + Hotel Reviews + Tweets,L3,42,42.0,True,0.06,0.8603284616176673,0.8700290833599243
+berturk_lodo_product_reviews_L1_seed123,Movie Reviews + Hotel Reviews + Tweets,L1,123,,True,0.13,0.9431817753982155,0.9443546830015667
+berturk_lodo_product_reviews_L1_seed2026,Movie Reviews + Hotel Reviews + Tweets,L1,2026,,True,0.25,0.9440432142339552,0.9447443952038697
+berturk_lodo_product_reviews_L1_seed42,Movie Reviews + Hotel Reviews + Tweets,L1,42,,True,0.7,0.9426514184826876,0.9446542828213685
+berturk_lodo_product_reviews_L2_seed123,Movie Reviews + Hotel Reviews + Tweets,L2,123,42.0,True,0.33,0.9060827740384964,0.9077660421227306
+berturk_lodo_product_reviews_L2_seed2026,Movie Reviews + Hotel Reviews + Tweets,L2,2026,42.0,True,0.24,0.9119435652245498,0.9132137393537395
+berturk_lodo_product_reviews_L2_seed42,Movie Reviews + Hotel Reviews + Tweets,L2,42,42.0,True,0.27,0.9055211878019035,0.9098664311169866
+berturk_lodo_product_reviews_L3_seed123,Movie Reviews + Hotel Reviews + Tweets,L3,123,42.0,True,0.2,0.919090807066422,0.922227534018361
+berturk_lodo_product_reviews_L3_seed2026,Movie Reviews + Hotel Reviews + Tweets,L3,2026,42.0,True,0.5,0.9204013055435519,0.9204013055435519
+berturk_lodo_product_reviews_L3_seed42,Movie Reviews + Hotel Reviews + Tweets,L3,42,42.0,True,0.31,0.9163868786263346,0.9199052279922787
+berturk_lodo_tweets_L1_seed123,Movie Reviews + Product Reviews + Hotel Reviews,L1,123,,True,0.93,0.9244936963076222,0.9249178973847773
+berturk_lodo_tweets_L1_seed2026,Movie Reviews + Product Reviews + Hotel Reviews,L1,2026,,True,0.72,0.9264015640366664,0.9277625997371555
+berturk_lodo_tweets_L1_seed42,Movie Reviews + Product Reviews + Hotel Reviews,L1,42,,True,0.46,0.9265175219119346,0.9269766355574705
+berturk_lodo_tweets_L2_seed123,Movie Reviews + Product Reviews + Hotel Reviews,L2,123,42.0,True,0.01,0.8700766367600288,0.885422961760129
+berturk_lodo_tweets_L2_seed2026,Movie Reviews + Product Reviews + Hotel Reviews,L2,2026,42.0,True,0.03,0.868842026913808,0.884106130270886
+berturk_lodo_tweets_L2_seed42,Movie Reviews + Product Reviews + Hotel Reviews,L2,42,42.0,True,0.01,0.8705868468960712,0.8859337451076
+berturk_lodo_tweets_L3_seed123,Movie Reviews + Product Reviews + Hotel Reviews,L3,123,42.0,True,0.01,0.8683010185691672,0.886659351105933
+berturk_lodo_tweets_L3_seed2026,Movie Reviews + Product Reviews + Hotel Reviews,L3,2026,42.0,True,0.05,0.8787415711967537,0.8888356583213047
+berturk_lodo_tweets_L3_seed42,Movie Reviews + Product Reviews + Hotel Reviews,L3,42,42.0,True,0.04,0.8771315172900724,0.8908824048873027
+berturk_movie_reviews_natural_seed123,Movie Reviews,natural,123,,False,0.67,0.9460796789842361,0.9470215312490824
+berturk_movie_reviews_natural_seed2026,Movie Reviews,natural,2026,,False,0.35,0.9479612055774684,0.9492747740816088
+berturk_movie_reviews_natural_seed42,Movie Reviews,natural,42,,False,0.85,0.9464587336209633,0.9475829878583175
+berturk_movie_reviews_single6000_seed123,Movie Reviews,single6000,123,42.0,False,0.22,0.9269200736006082,0.929162316758942
+berturk_movie_reviews_single6000_seed2026,Movie Reviews,single6000,2026,42.0,False,0.28,0.9274837615814758,0.9287985439647286
+berturk_movie_reviews_single6000_seed42,Movie Reviews,single6000,42,42.0,False,0.23,0.9261648565881698,0.9272719858710013
+berturk_product_reviews_balanced_samp123_seed123,Product Reviews,balanced,123,123.0,False,0.02,0.7557294359909238,0.8333573688855336
+berturk_product_reviews_balanced_samp2026_seed2026,Product Reviews,balanced,2026,2026.0,False,0.01,0.7745741199763825,0.8384033813588947
+berturk_product_reviews_balanced_seed123,Product Reviews,balanced,123,,False,0.01,0.7662586415912395,0.8285305160389396
+berturk_product_reviews_balanced_seed2026,Product Reviews,balanced,2026,,False,0.05,0.7650595756719827,0.8438397996142024
+berturk_product_reviews_balanced_seed42,Product Reviews,balanced,42,,False,0.02,0.7569741822629144,0.8369922152740381
+berturk_product_reviews_natural_seed123,Product Reviews,natural,123,,False,0.8,0.8529346033828753,0.8543396034693571
+berturk_product_reviews_natural_seed2026,Product Reviews,natural,2026,,False,0.48,0.8550256103457115,0.8552145843261145
+berturk_product_reviews_natural_seed42,Product Reviews,natural,42,,False,0.81,0.8533800815003084,0.8550968577565929
+berturk_product_reviews_single6000_seed123,Product Reviews,single6000,123,42.0,False,0.01,0.7649935938468884,0.8197288620671214
+berturk_product_reviews_single6000_seed2026,Product Reviews,single6000,2026,42.0,False,0.03,0.7512002967661089,0.8118974025639978
+berturk_product_reviews_single6000_seed42,Product Reviews,single6000,42,42.0,False,0.04,0.754431657320144,0.8153223705300022
+berturk_product_reviews_sizematched_samp123_seed123,Product Reviews,sizematched,123,123.0,False,0.88,0.8302385176753923,0.8363154242187847
+berturk_product_reviews_sizematched_samp2026_seed2026,Product Reviews,sizematched,2026,2026.0,False,0.79,0.8289536613453721,0.8316978095962047
+berturk_product_reviews_sizematched_seed123,Product Reviews,sizematched,123,,False,0.28,0.835027111323086,0.8365160156524053
+berturk_product_reviews_sizematched_seed2026,Product Reviews,sizematched,2026,,False,0.92,0.8328088614990519,0.8337304030691991
+berturk_product_reviews_sizematched_seed42,Product Reviews,sizematched,42,,False,0.91,0.8347828532270081,0.8381368753084746
+berturk_product_reviews_weighted_seed123,Product Reviews,weighted,123,,False,0.68,0.8580646167823914,0.8601516453489573
+berturk_product_reviews_weighted_seed2026,Product Reviews,weighted,2026,,False,0.65,0.8574159917588335,0.8580541951017763
+berturk_product_reviews_weighted_seed42,Product Reviews,weighted,42,,False,0.45,0.8550971154960034,0.8551423074669624
+berturk_tweets_natural_seed123,Tweets,natural,123,,False,0.59,0.9222493830860021,0.9232349496834124
+berturk_tweets_natural_seed2026,Tweets,natural,2026,,False,0.64,0.9259898409159879,0.9270159772263429
+berturk_tweets_natural_seed42,Tweets,natural,42,,False,0.43,0.9240498886606066,0.9258512750797158
+berturk_tweets_single6000_seed123,Tweets,single6000,123,42.0,False,0.38,0.9197435491112695,0.9214898018532471
+berturk_tweets_single6000_seed2026,Tweets,single6000,2026,42.0,False,0.73,0.9186801955743571,0.9207173907127146
+berturk_tweets_single6000_seed42,Tweets,single6000,42,42.0,False,0.25,0.9169670320596189,0.9213197549263124

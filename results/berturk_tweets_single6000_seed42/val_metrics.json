@@ -1,0 +1,10 @@
+{
+  "eval_loss": 0.3304367959499359,
+  "eval_accuracy": 0.9176470588235294,
+  "eval_precision": 0.9163023120853612,
+  "eval_recall": 0.9178177618341629,
+  "eval_macro_f1": 0.9169670320596189,
+  "eval_f1_tweets": 0.9169670320596189,
+  "eval_mean_source_f1": 0.9169670320596189,
+  "best_checkpoint": "../checkpoints/berturk_tweets_single6000_seed42\\checkpoint-1125"
+}

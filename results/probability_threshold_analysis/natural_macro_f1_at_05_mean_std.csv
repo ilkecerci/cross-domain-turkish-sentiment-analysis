@@ -1,0 +1,5 @@
+source,Movie Reviews,Product Reviews,Hotel Reviews,Tweets
+Movie Reviews,0.946 ± 0.001,0.682 ± 0.023,0.916 ± 0.007,0.596 ± 0.021
+Product Reviews,0.836 ± 0.011,0.861 ± 0.001,0.924 ± 0.002,0.561 ± 0.034
+Hotel Reviews,0.863 ± 0.004,0.755 ± 0.006,0.982 ± 0.003,0.621 ± 0.022
+Tweets,0.357 ± 0.005,0.487 ± 0.000,0.422 ± 0.027,0.918 ± 0.002
