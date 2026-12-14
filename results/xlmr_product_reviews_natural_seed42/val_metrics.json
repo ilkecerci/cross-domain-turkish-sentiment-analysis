@@ -1,0 +1,10 @@
+{
+  "eval_loss": 0.19433581829071045,
+  "eval_accuracy": 0.9372302696235525,
+  "eval_precision": 0.7312536074954213,
+  "eval_recall": 0.5345936525521406,
+  "eval_macro_f1": 0.5483325639568987,
+  "eval_f1_product_reviews": 0.5483325639568987,
+  "eval_mean_source_f1": 0.5483325639568987,
+  "best_checkpoint": "../checkpoints/xlmr_product_reviews_natural_seed42\\checkpoint-30717"
+}

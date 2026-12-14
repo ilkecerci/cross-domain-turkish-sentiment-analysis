@@ -1,0 +1,5 @@
+model,source,target_holdout,mode,seed,sampling_seed,dataset_version,target,setting,n_test,accuracy,macro_precision,macro_recall,macro_f1,neg_precision,neg_recall,neg_f1,neg_support,pos_precision,pos_recall,pos_f1,pos_support,pct_pred_negative,pct_pred_positive,tn,fp,fn,tp
+xlmr,Product Reviews,,sizematched,42,42,V3,Movie Reviews,cross-domain,10646,0.4994364080405786,0.2497182040202893,0.5,0.3330827538683205,0.0,0.0,0.0,5329,0.4994364080405786,1.0,0.666165507736641,5317,0.0,1.0,0,5329,0,5317
+xlmr,Product Reviews,,sizematched,42,42,V3,Product Reviews,in-domain,46808,0.936827038113143,0.4684135190565715,0.5,0.4836916356897826,0.0,0.0,0.0,2957,0.936827038113143,1.0,0.9673832713795651,43851,0.0,1.0,0,2957,0,43851
+xlmr,Product Reviews,,sizematched,42,42,V3,Hotel Reviews,cross-domain,2232,0.49507168458781364,0.24753584229390682,0.5,0.3311357506742583,0.0,0.0,0.0,1127,0.49507168458781364,1.0,0.6622715013485166,1105,0.0,1.0,0,1127,0,1105
+xlmr,Product Reviews,,sizematched,42,42,V3,Tweets,cross-domain,2210,0.5506787330316743,0.2753393665158371,0.5,0.35512109716953605,0.0,0.0,0.0,993,0.5506787330316743,1.0,0.7102421943390721,1217,0.0,1.0,0,993,0,1217

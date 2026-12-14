@@ -1,0 +1,10 @@
+{
+  "eval_loss": 0.6428781747817993,
+  "eval_accuracy": 0.9032602657778918,
+  "eval_precision": 0.6476748194523437,
+  "eval_recall": 0.7215321484393684,
+  "eval_macro_f1": 0.6743765707047475,
+  "eval_f1_product_reviews": 0.6743765707047475,
+  "eval_mean_source_f1": 0.6743765707047475,
+  "best_checkpoint": "../checkpoints/xlmr_product_reviews_weighted_seed123\\checkpoint-30717"
+}

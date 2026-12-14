@@ -1,0 +1,5 @@
+{
+  "model_name": "FacebookAI/xlm-roberta-base",
+  "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+  "note": "read from the local Hugging Face cache that was used for all 12 XLM-R runs"
+}
