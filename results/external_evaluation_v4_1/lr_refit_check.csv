@@ -1,0 +1,17 @@
+run,target,prediction_agreement,macro_f1_saved,macro_f1_refit,difference,sklearn_version,n_iter_refit,n_iter_original
+lr_movie_reviews_natural_seed42,Movie Reviews,1.0,0.9132047674897409,0.9132047674897409,0.0,1.9.1,21,21
+lr_movie_reviews_natural_seed42,Product Reviews,1.0,0.5929204953034073,0.5929204953034073,0.0,1.9.1,21,21
+lr_movie_reviews_natural_seed42,Hotel Reviews,1.0,0.8784142136021578,0.8784142136021578,0.0,1.9.1,21,21
+lr_movie_reviews_natural_seed42,Tweets,1.0,0.5416256319146255,0.5416256319146255,0.0,1.9.1,21,21
+lr_product_reviews_natural_seed42,Movie Reviews,1.0,0.5708750113304157,0.5708750113304157,0.0,1.9.1,41,41
+lr_product_reviews_natural_seed42,Product Reviews,1.0,0.7342767573851101,0.7342767573851101,0.0,1.9.1,41,41
+lr_product_reviews_natural_seed42,Hotel Reviews,1.0,0.5975208532982518,0.5975208532982518,0.0,1.9.1,41,41
+lr_product_reviews_natural_seed42,Tweets,1.0,0.3652941176470588,0.3652941176470588,0.0,1.9.1,41,41
+lr_hotel_reviews_natural_seed42,Movie Reviews,1.0,0.7356782224789171,0.7356782224789171,0.0,1.9.1,22,22
+lr_hotel_reviews_natural_seed42,Product Reviews,1.0,0.5962988035572269,0.5962988035572269,0.0,1.9.1,22,22
+lr_hotel_reviews_natural_seed42,Hotel Reviews,1.0,0.9592169392103251,0.9592169392103251,0.0,1.9.1,22,22
+lr_hotel_reviews_natural_seed42,Tweets,1.0,0.5098815961351288,0.5098815961351288,0.0,1.9.1,22,22
+lr_tweets_natural_seed42,Movie Reviews,1.0,0.34778375355535385,0.34778375355535385,0.0,1.9.1,27,27
+lr_tweets_natural_seed42,Product Reviews,1.0,0.49556772312612957,0.49556772312612957,0.0,1.9.1,27,27
+lr_tweets_natural_seed42,Hotel Reviews,1.0,0.3456622520731497,0.3456622520731497,0.0,1.9.1,27,27
+lr_tweets_natural_seed42,Tweets,1.0,0.8474051785572888,0.8474051785572888,0.0,1.9.1,27,27
