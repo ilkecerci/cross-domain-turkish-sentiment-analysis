@@ -32,8 +32,8 @@ Binary sentiment classification (Positive / Negative) on four Turkish domains, d
 - **Current dataset version: V3.** Partitions are 70/10/20, stratified by domain + sentiment label (seed 42), and are never changed by later experiments.
 - **HUMIR Movie/Hotel separation** uses the original HUMIR `Type` labels (`Alaettin/Humir-Sentiment-Datasets`). The keyword-based (`domain_keyword`) and ML-based (`domain_ml`) domain assignments are kept as additional columns for the domain-identification experiments.
 - **Balanced training set** (`train_4domain_balanced_v3.csv`): majority class randomly undersampled per domain, training partition only.
-- **External validation set** (movie reviews, rating-based labels): kept completely separate from training, checkpoint selection and tuning. The near-duplicate-cleaned version (V4) is in preparation.
-- Data files are **not** stored in this repository (`data/` is git-ignored); they are shared on Google Drive.
+- **External validation set** (movie reviews, rating-based labels): kept completely separate from training, checkpoint selection and tuning. The leak-free deduplicated and manually audited version (**V4.1**, `external_validation_movie_v4_1.csv`, MD5 `3155c9efbf6087fb05cbdb912f72f980`) contains **46,160** samples (**39,217** Positive, **6,943** Negative) after removing **2,223** exact/near-duplicate and conflicting-label samples from V3 (`48,383` samples).
+- Data files and trained checkpoints are **not** stored in this repository (`data/` and `models/` are git-ignored); they are shared on Google Drive in `CENG499_cross_domain_sentiment/` (`data/` and `models/`).
 
 ## Experimental Protocol
 
@@ -67,10 +67,15 @@ models/      (git-ignored) trained checkpoints, also stored on Google Drive
 | `04_logistic_regression_baseline_v3` | TF-IDF + Logistic Regression in-domain baseline on V3 (`_v2` and the unnumbered version are earlier versions) |
 | `05_berturk_movie_initial_v3_seed42` | Initial BERTurk experiment (Movie Reviews) |
 | `06_humir_domain_identification` | HUMIR domain identification: keyword (A) vs. TF-IDF + LR (B) vs. original labels (C) |
-| `07_external_near_duplicate_analysis` | Near-duplicate analysis of the external validation set |
+| `07_external_near_duplicate_analysis_v3` | Exact/near-duplicate and label-conflict cleaning of the external validation set (V3 → V4 / V4.1, 46,160 samples) |
 | `08_berturk_natural_all_domains_seed42` | BERTurk natural training on all four domains, 4 × 4 in-domain / cross-domain results |
 | `09_berturk_product_conditions` | Product Reviews: natural, class-weighted, balanced and size-matched training (seeds 42, 123, 2026) |
+| `10_lr_cross_domain_baseline` | TF-IDF + Logistic Regression 4 × 4 in-domain and cross-domain baseline |
 | `11_multi_domain_lodo_preparation` | Leave-one-domain-out configurations (preparation only, no training) |
+| `14b_overlap_new_architectures` | Clean-subset evaluation (XLM-R, ModernBERT-TR) and clean-validation threshold sensitivity (all 3 architectures) |
+| `17_modernbert_tr_seed2026_runner` | ModernBERT-TR Product Reviews training conditions (seed 2026) |
+| `17_xlmr_runner` | XLM-RoBERTa-base Product Reviews training conditions (seeds 42, 123, 2026) |
+| `18_external_evaluation` | External validation (V4.1) evaluation and calibration metrics for LR, XLM-R, and ModernBERT-TR |
 | `archive/` | Pilot run and early dataset analysis |
 
 ### Result folders
