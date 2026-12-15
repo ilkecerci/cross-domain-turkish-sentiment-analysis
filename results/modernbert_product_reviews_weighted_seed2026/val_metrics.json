@@ -1,0 +1,10 @@
+{
+  "eval_loss": 0.800711452960968,
+  "eval_accuracy": 0.9697474682732983,
+  "eval_precision": 0.8978554658899714,
+  "eval_recall": 0.8302104295150616,
+  "eval_macro_f1": 0.8603771874149968,
+  "eval_f1_product_reviews": 0.8603771874149968,
+  "eval_mean_source_f1": 0.8603771874149968,
+  "best_checkpoint": "../checkpoints/modernbert_product_reviews_weighted_seed2026\\checkpoint-20478"
+}
