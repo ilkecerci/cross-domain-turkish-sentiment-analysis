@@ -1,0 +1,10 @@
+{
+  "eval_loss": 0.12070928514003754,
+  "eval_accuracy": 0.9703029526129129,
+  "eval_precision": 0.896528107247971,
+  "eval_recall": 0.8380786541645386,
+  "eval_macro_f1": 0.8645938492295979,
+  "eval_f1_product_reviews": 0.8645938492295979,
+  "eval_mean_source_f1": 0.8645938492295979,
+  "best_checkpoint": "../checkpoints/modernbert_product_reviews_natural_seed42\\checkpoint-10239"
+}
