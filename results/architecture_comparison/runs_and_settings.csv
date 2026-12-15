@@ -1,0 +1,37 @@
+architecture,mode,seed,run,model,revision,n_train,batch,effective_batch,precision,gpu,train_hours,transformers,torch
+BERTurk,natural,42,berturk_product_reviews_natural_seed42,dbmdz/bert-base-turkish-cased,,163823,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,,5.23.0,2.15.0+cu132
+BERTurk,natural,123,berturk_product_reviews_natural_seed123,dbmdz/bert-base-turkish-cased,,163823,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,1.22,5.23.0,2.15.0+cu132
+BERTurk,natural,2026,berturk_product_reviews_natural_seed2026,dbmdz/bert-base-turkish-cased,,163823,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,1.22,5.23.0,2.15.0+cu132
+BERTurk,weighted,42,berturk_product_reviews_weighted_seed42,dbmdz/bert-base-turkish-cased,,163823,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,1.24,5.23.0,2.15.0+cu132
+BERTurk,weighted,123,berturk_product_reviews_weighted_seed123,dbmdz/bert-base-turkish-cased,,163823,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,1.23,5.23.0,2.15.0+cu132
+BERTurk,weighted,2026,berturk_product_reviews_weighted_seed2026,dbmdz/bert-base-turkish-cased,,163823,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,1.23,5.23.0,2.15.0+cu132
+BERTurk,balanced,42,berturk_product_reviews_balanced_seed42,dbmdz/bert-base-turkish-cased,,20694,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0.19,5.23.0,2.15.0+cu132
+BERTurk,balanced,123,berturk_product_reviews_balanced_seed123,dbmdz/bert-base-turkish-cased,,20694,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0.19,5.23.0,2.15.0+cu132
+BERTurk,balanced,2026,berturk_product_reviews_balanced_seed2026,dbmdz/bert-base-turkish-cased,,20694,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0.19,5.23.0,2.15.0+cu132
+BERTurk,sizematched,42,berturk_product_reviews_sizematched_seed42,dbmdz/bert-base-turkish-cased,,20694,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0.19,5.23.0,2.15.0+cu132
+BERTurk,sizematched,123,berturk_product_reviews_sizematched_seed123,dbmdz/bert-base-turkish-cased,,20694,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0.19,5.23.0,2.15.0+cu132
+BERTurk,sizematched,2026,berturk_product_reviews_sizematched_seed2026,dbmdz/bert-base-turkish-cased,,20694,16 x 1,16,fp16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0.19,5.23.0,2.15.0+cu132
+XLM-R,natural,42,xlmr_product_reviews_natural_seed42,FacebookAI/xlm-roberta-base,e73636d4f797,163823,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,2.22,5.23.0,2.15.0+cu132
+XLM-R,natural,123,xlmr_product_reviews_natural_seed123,FacebookAI/xlm-roberta-base,e73636d4f797,163823,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,2.16,5.23.0,2.15.0+cu132
+XLM-R,natural,2026,xlmr_product_reviews_natural_seed2026,FacebookAI/xlm-roberta-base,e73636d4f797,163823,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,2.12,5.23.0,2.15.0+cu132
+XLM-R,weighted,42,xlmr_product_reviews_weighted_seed42,FacebookAI/xlm-roberta-base,e73636d4f797,163823,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,2.24,5.23.0,2.15.0+cu132
+XLM-R,weighted,123,xlmr_product_reviews_weighted_seed123,FacebookAI/xlm-roberta-base,e73636d4f797,163823,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,2.12,5.23.0,2.15.0+cu132
+XLM-R,weighted,2026,xlmr_product_reviews_weighted_seed2026,FacebookAI/xlm-roberta-base,e73636d4f797,163823,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,2.11,5.23.0,2.15.0+cu132
+XLM-R,balanced,42,xlmr_product_reviews_balanced_seed42,FacebookAI/xlm-roberta-base,e73636d4f797,20694,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,0.32,5.23.0,2.15.0+cu132
+XLM-R,balanced,123,xlmr_product_reviews_balanced_seed123,FacebookAI/xlm-roberta-base,e73636d4f797,20694,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,0.3,5.23.0,2.15.0+cu132
+XLM-R,balanced,2026,xlmr_product_reviews_balanced_seed2026,FacebookAI/xlm-roberta-base,e73636d4f797,20694,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,0.32,5.23.0,2.15.0+cu132
+XLM-R,sizematched,42,xlmr_product_reviews_sizematched_seed42,FacebookAI/xlm-roberta-base,e73636d4f797,20694,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,0.31,5.23.0,2.15.0+cu132
+XLM-R,sizematched,123,xlmr_product_reviews_sizematched_seed123,FacebookAI/xlm-roberta-base,e73636d4f797,20694,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,0.3,5.23.0,2.15.0+cu132
+XLM-R,sizematched,2026,xlmr_product_reviews_sizematched_seed2026,FacebookAI/xlm-roberta-base,e73636d4f797,20694,8 x 2,16,fp16,NVIDIA GeForce RTX 4060 Laptop GPU,0.3,5.23.0,2.15.0+cu132
+ModernBERT-TR,natural,42,modernbert_product_reviews_natural_seed42,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,163823,4 x 4,16,bf16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,6.65,5.23.0,2.15.0+cu132
+ModernBERT-TR,natural,123,modernbert_product_reviews_natural_seed123,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,163823,4 x 4,16,bf16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,7.05,5.23.0,2.15.0+cu132
+ModernBERT-TR,natural,2026,modernbert_product_reviews_natural_seed2026,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,163823,4 x 4,16,bf16,NVIDIA GeForce RTX 4060 Laptop GPU,5.19,5.23.0,2.15.0+cu132
+ModernBERT-TR,weighted,42,modernbert_product_reviews_weighted_seed42,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,163823,4 x 4,16,bf16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,7.11,5.23.0,2.15.0+cu132
+ModernBERT-TR,weighted,123,modernbert_product_reviews_weighted_seed123,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,163823,4 x 4,16,bf16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,7.04,5.23.0,2.15.0+cu132
+ModernBERT-TR,weighted,2026,modernbert_product_reviews_weighted_seed2026,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,163823,4 x 4,16,bf16,NVIDIA GeForce RTX 4060 Laptop GPU,5.13,5.23.0,2.15.0+cu132
+ModernBERT-TR,balanced,42,modernbert_product_reviews_balanced_seed42,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,20694,4 x 4,16,bf16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0.99,5.23.0,2.15.0+cu132
+ModernBERT-TR,balanced,123,modernbert_product_reviews_balanced_seed123,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,20694,4 x 4,16,bf16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0.94,5.23.0,2.15.0+cu132
+ModernBERT-TR,balanced,2026,modernbert_product_reviews_balanced_seed2026,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,20694,4 x 4,16,bf16,NVIDIA GeForce RTX 4060 Laptop GPU,0.7,5.23.0,2.15.0+cu132
+ModernBERT-TR,sizematched,42,modernbert_product_reviews_sizematched_seed42,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,20694,4 x 4,16,bf16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,1.01,5.23.0,2.15.0+cu132
+ModernBERT-TR,sizematched,123,modernbert_product_reviews_sizematched_seed123,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,20694,4 x 4,16,bf16,NVIDIA GeForce RTX 3050 Ti Laptop GPU,1.14,5.23.0,2.15.0+cu132
+ModernBERT-TR,sizematched,2026,modernbert_product_reviews_sizematched_seed2026,ytu-ce-cosmos/modernbert-tr-base,d16b9da8f7dc,20694,4 x 4,16,bf16,NVIDIA GeForce RTX 4060 Laptop GPU,0.7,5.23.0,2.15.0+cu132
