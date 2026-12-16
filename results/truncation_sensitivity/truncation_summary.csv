@@ -1,0 +1,106 @@
+architecture,source,mode,target,group,n,n_negative,reliable,macro_f1,neg_recall,pos_recall
+BERTurk,Product Reviews,natural,Movie Reviews,not truncated,10461,5235,True,0.838 ± 0.010,0.696 ± 0.019,0.987 ± 0.002
+BERTurk,Product Reviews,natural,Movie Reviews,truncated,185,94,True,0.726 ± 0.047,0.521 ± 0.074,0.963 ± 0.006
+BERTurk,Product Reviews,natural,Product Reviews,not truncated,46750,2954,True,0.861 ± 0.001,0.685 ± 0.010,0.988 ± 0.001
+BERTurk,Product Reviews,natural,Product Reviews,truncated,58,3,False,0.872 ± 0.041,0.667 ± 0.000,0.994 ± 0.010
+BERTurk,Product Reviews,natural,Hotel Reviews,not truncated,2036,947,True,0.934 ± 0.002,0.880 ± 0.004,0.982 ± 0.001
+BERTurk,Product Reviews,natural,Hotel Reviews,truncated,196,180,True,0.672 ± 0.013,0.806 ± 0.015,0.938 ± 0.000
+BERTurk,Product Reviews,natural,Tweets,not truncated,2210,993,True,0.561 ± 0.034,0.288 ± 0.065,0.889 ± 0.028
+BERTurk,Product Reviews,weighted,Movie Reviews,not truncated,10461,5235,True,0.850 ± 0.027,0.720 ± 0.055,0.985 ± 0.005
+BERTurk,Product Reviews,weighted,Movie Reviews,truncated,185,94,True,0.735 ± 0.061,0.539 ± 0.114,0.963 ± 0.017
+BERTurk,Product Reviews,weighted,Product Reviews,not truncated,46750,2954,True,0.863 ± 0.004,0.703 ± 0.026,0.987 ± 0.002
+BERTurk,Product Reviews,weighted,Product Reviews,truncated,58,3,False,0.872 ± 0.041,0.667 ± 0.000,0.994 ± 0.010
+BERTurk,Product Reviews,weighted,Hotel Reviews,not truncated,2036,947,True,0.939 ± 0.013,0.893 ± 0.031,0.980 ± 0.004
+BERTurk,Product Reviews,weighted,Hotel Reviews,truncated,196,180,True,0.703 ± 0.069,0.831 ± 0.064,0.938 ± 0.000
+BERTurk,Product Reviews,weighted,Tweets,not truncated,2210,993,True,0.586 ± 0.025,0.348 ± 0.060,0.856 ± 0.025
+BERTurk,Product Reviews,balanced,Movie Reviews,not truncated,10461,5235,True,0.911 ± 0.002,0.921 ± 0.015,0.901 ± 0.012
+BERTurk,Product Reviews,balanced,Movie Reviews,truncated,185,94,True,0.814 ± 0.032,0.883 ± 0.070,0.747 ± 0.122
+BERTurk,Product Reviews,balanced,Product Reviews,not truncated,46750,2954,True,0.761 ± 0.006,0.890 ± 0.008,0.917 ± 0.005
+BERTurk,Product Reviews,balanced,Product Reviews,truncated,58,3,False,0.690 ± 0.054,0.889 ± 0.192,0.885 ± 0.010
+BERTurk,Product Reviews,balanced,Hotel Reviews,not truncated,2036,947,True,0.954 ± 0.002,0.978 ± 0.007,0.933 ± 0.003
+BERTurk,Product Reviews,balanced,Hotel Reviews,truncated,196,180,True,0.885 ± 0.056,0.965 ± 0.032,0.896 ± 0.036
+BERTurk,Product Reviews,balanced,Tweets,not truncated,2210,993,True,0.646 ± 0.028,0.879 ± 0.008,0.468 ± 0.048
+BERTurk,Product Reviews,sizematched,Movie Reviews,not truncated,10461,5235,True,0.840 ± 0.007,0.705 ± 0.016,0.982 ± 0.004
+BERTurk,Product Reviews,sizematched,Movie Reviews,truncated,185,94,True,0.651 ± 0.030,0.408 ± 0.054,0.952 ± 0.013
+BERTurk,Product Reviews,sizematched,Product Reviews,not truncated,46750,2954,True,0.838 ± 0.003,0.663 ± 0.013,0.984 ± 0.002
+BERTurk,Product Reviews,sizematched,Product Reviews,truncated,58,3,False,0.824 ± 0.000,0.667 ± 0.000,0.982 ± 0.000
+BERTurk,Product Reviews,sizematched,Hotel Reviews,not truncated,2036,947,True,0.928 ± 0.009,0.874 ± 0.020,0.976 ± 0.001
+BERTurk,Product Reviews,sizematched,Hotel Reviews,truncated,196,180,True,0.659 ± 0.025,0.791 ± 0.027,0.938 ± 0.000
+BERTurk,Product Reviews,sizematched,Tweets,not truncated,2210,993,True,0.608 ± 0.032,0.401 ± 0.071,0.834 ± 0.023
+XLM-R,Product Reviews,natural,Movie Reviews,not truncated,10398,5200,True,0.555 ± 0.192,0.269 ± 0.268,0.991 ± 0.003
+XLM-R,Product Reviews,natural,Movie Reviews,truncated,248,129,True,0.437 ± 0.196,0.137 ± 0.237,0.994 ± 0.010
+XLM-R,Product Reviews,natural,Product Reviews,not truncated,46703,2950,True,0.692 ± 0.144,0.326 ± 0.267,0.992 ± 0.003
+XLM-R,Product Reviews,natural,Product Reviews,truncated,105,7,False,0.537 ± 0.095,0.095 ± 0.165,0.990 ± 0.018
+XLM-R,Product Reviews,natural,Hotel Reviews,not truncated,1942,865,True,0.588 ± 0.264,0.313 ± 0.404,0.993 ± 0.007
+XLM-R,Product Reviews,natural,Hotel Reviews,truncated,290,262,True,0.247 ± 0.272,0.210 ± 0.360,0.988 ± 0.021
+XLM-R,Product Reviews,natural,Tweets,not truncated,2210,993,True,0.426 ± 0.019,0.092 ± 0.025,0.931 ± 0.013
+XLM-R,Product Reviews,weighted,Movie Reviews,not truncated,10398,5200,True,0.689 ± 0.095,0.476 ± 0.131,0.938 ± 0.039
+XLM-R,Product Reviews,weighted,Movie Reviews,truncated,248,129,True,0.512 ± 0.140,0.243 ± 0.173,0.913 ± 0.042
+XLM-R,Product Reviews,weighted,Product Reviews,not truncated,46703,2950,True,0.730 ± 0.103,0.537 ± 0.128,0.954 ± 0.029
+XLM-R,Product Reviews,weighted,Product Reviews,truncated,105,7,False,0.622 ± 0.077,0.286 ± 0.143,0.952 ± 0.012
+XLM-R,Product Reviews,weighted,Hotel Reviews,not truncated,1942,865,True,0.737 ± 0.150,0.516 ± 0.263,0.978 ± 0.006
+XLM-R,Product Reviews,weighted,Hotel Reviews,truncated,290,262,True,0.405 ± 0.213,0.398 ± 0.304,0.952 ± 0.021
+XLM-R,Product Reviews,weighted,Tweets,not truncated,2210,993,True,0.521 ± 0.059,0.342 ± 0.176,0.743 ± 0.134
+XLM-R,Product Reviews,balanced,Movie Reviews,not truncated,10398,5200,True,0.869 ± 0.022,0.853 ± 0.073,0.885 ± 0.030
+XLM-R,Product Reviews,balanced,Movie Reviews,truncated,248,129,True,0.753 ± 0.030,0.757 ± 0.139,0.754 ± 0.092
+XLM-R,Product Reviews,balanced,Product Reviews,not truncated,46703,2950,True,0.753 ± 0.017,0.858 ± 0.041,0.916 ± 0.017
+XLM-R,Product Reviews,balanced,Product Reviews,truncated,105,7,False,0.637 ± 0.032,0.619 ± 0.082,0.867 ± 0.035
+XLM-R,Product Reviews,balanced,Hotel Reviews,not truncated,1942,865,True,0.934 ± 0.015,0.939 ± 0.051,0.932 ± 0.014
+XLM-R,Product Reviews,balanced,Hotel Reviews,truncated,290,262,True,0.852 ± 0.099,0.924 ± 0.069,0.964 ± 0.000
+XLM-R,Product Reviews,balanced,Tweets,not truncated,2210,993,True,0.587 ± 0.015,0.743 ± 0.083,0.468 ± 0.084
+XLM-R,Product Reviews,sizematched,Movie Reviews,not truncated,10398,5200,True,0.544 ± 0.189,0.254 ± 0.232,0.990 ± 0.009
+XLM-R,Product Reviews,sizematched,Movie Reviews,truncated,248,129,True,0.390 ± 0.071,0.067 ± 0.074,0.992 ± 0.008
+XLM-R,Product Reviews,sizematched,Product Reviews,not truncated,46703,2950,True,0.672 ± 0.164,0.320 ± 0.278,0.989 ± 0.010
+XLM-R,Product Reviews,sizematched,Product Reviews,truncated,105,7,False,0.628 ± 0.154,0.190 ± 0.218,1.000 ± 0.000
+XLM-R,Product Reviews,sizematched,Hotel Reviews,not truncated,1942,865,True,0.608 ± 0.220,0.325 ± 0.289,0.989 ± 0.010
+XLM-R,Product Reviews,sizematched,Hotel Reviews,truncated,290,262,True,0.237 ± 0.135,0.172 ± 0.157,0.976 ± 0.021
+XLM-R,Product Reviews,sizematched,Tweets,not truncated,2210,993,True,0.410 ± 0.049,0.072 ± 0.063,0.949 ± 0.044
+ModernBERT-TR,Product Reviews,natural,Movie Reviews,not truncated,10475,5241,True,0.861 ± 0.007,0.737 ± 0.015,0.989 ± 0.002
+ModernBERT-TR,Product Reviews,natural,Movie Reviews,truncated,171,88,True,0.765 ± 0.060,0.583 ± 0.108,0.976 ± 0.012
+ModernBERT-TR,Product Reviews,natural,Product Reviews,not truncated,46756,2955,True,0.870 ± 0.001,0.709 ± 0.010,0.989 ± 0.001
+ModernBERT-TR,Product Reviews,natural,Product Reviews,truncated,52,2,False,0.769 ± 0.051,0.500 ± 0.000,0.987 ± 0.012
+ModernBERT-TR,Product Reviews,natural,Hotel Reviews,not truncated,2051,962,True,0.946 ± 0.007,0.910 ± 0.012,0.979 ± 0.003
+ModernBERT-TR,Product Reviews,natural,Hotel Reviews,truncated,181,165,True,0.748 ± 0.039,0.867 ± 0.032,0.938 ± 0.000
+ModernBERT-TR,Product Reviews,natural,Tweets,not truncated,2210,993,True,0.515 ± 0.037,0.209 ± 0.059,0.915 ± 0.022
+ModernBERT-TR,Product Reviews,weighted,Movie Reviews,not truncated,10475,5241,True,0.862 ± 0.004,0.739 ± 0.008,0.989 ± 0.000
+ModernBERT-TR,Product Reviews,weighted,Movie Reviews,truncated,171,88,True,0.778 ± 0.017,0.602 ± 0.030,0.976 ± 0.012
+ModernBERT-TR,Product Reviews,weighted,Product Reviews,not truncated,46756,2955,True,0.871 ± 0.003,0.688 ± 0.008,0.991 ± 0.000
+ModernBERT-TR,Product Reviews,weighted,Product Reviews,truncated,52,2,False,0.655 ± 0.147,0.333 ± 0.289,0.980 ± 0.000
+ModernBERT-TR,Product Reviews,weighted,Hotel Reviews,not truncated,2051,962,True,0.945 ± 0.003,0.902 ± 0.005,0.984 ± 0.001
+ModernBERT-TR,Product Reviews,weighted,Hotel Reviews,truncated,181,165,True,0.761 ± 0.028,0.879 ± 0.022,0.938 ± 0.000
+ModernBERT-TR,Product Reviews,weighted,Tweets,not truncated,2210,993,True,0.510 ± 0.034,0.199 ± 0.054,0.922 ± 0.025
+ModernBERT-TR,Product Reviews,balanced,Movie Reviews,not truncated,10475,5241,True,0.914 ± 0.002,0.900 ± 0.024,0.928 ± 0.019
+ModernBERT-TR,Product Reviews,balanced,Movie Reviews,truncated,171,88,True,0.803 ± 0.008,0.784 ± 0.104,0.827 ± 0.114
+ModernBERT-TR,Product Reviews,balanced,Product Reviews,not truncated,46756,2955,True,0.780 ± 0.022,0.879 ± 0.022,0.929 ± 0.015
+ModernBERT-TR,Product Reviews,balanced,Product Reviews,truncated,52,2,False,0.630 ± 0.050,0.667 ± 0.289,0.893 ± 0.083
+ModernBERT-TR,Product Reviews,balanced,Hotel Reviews,not truncated,2051,962,True,0.957 ± 0.004,0.980 ± 0.010,0.937 ± 0.013
+ModernBERT-TR,Product Reviews,balanced,Hotel Reviews,truncated,181,165,True,0.913 ± 0.034,0.972 ± 0.015,0.938 ± 0.000
+ModernBERT-TR,Product Reviews,balanced,Tweets,not truncated,2210,993,True,0.647 ± 0.011,0.798 ± 0.074,0.530 ± 0.071
+ModernBERT-TR,Product Reviews,sizematched,Movie Reviews,not truncated,10475,5241,True,0.823 ± 0.030,0.666 ± 0.059,0.989 ± 0.005
+ModernBERT-TR,Product Reviews,sizematched,Movie Reviews,truncated,171,88,True,0.611 ± 0.091,0.333 ± 0.125,0.988 ± 0.000
+ModernBERT-TR,Product Reviews,sizematched,Product Reviews,not truncated,46756,2955,True,0.843 ± 0.003,0.640 ± 0.028,0.988 ± 0.002
+ModernBERT-TR,Product Reviews,sizematched,Product Reviews,truncated,52,2,False,0.552 ± 0.115,0.167 ± 0.289,0.973 ± 0.023
+ModernBERT-TR,Product Reviews,sizematched,Hotel Reviews,not truncated,2051,962,True,0.921 ± 0.022,0.855 ± 0.048,0.981 ± 0.003
+ModernBERT-TR,Product Reviews,sizematched,Hotel Reviews,truncated,181,165,True,0.625 ± 0.087,0.729 ± 0.118,0.938 ± 0.000
+ModernBERT-TR,Product Reviews,sizematched,Tweets,not truncated,2210,993,True,0.529 ± 0.046,0.236 ± 0.078,0.904 ± 0.034
+BERTurk,Movie Reviews,natural,Movie Reviews,not truncated,10461,5235,True,0.947 ± 0.001,0.943 ± 0.005,0.950 ± 0.004
+BERTurk,Movie Reviews,natural,Movie Reviews,truncated,185,94,True,0.880 ± 0.015,0.936 ± 0.000,0.824 ± 0.029
+BERTurk,Movie Reviews,natural,Product Reviews,not truncated,46750,2954,True,0.682 ± 0.023,0.878 ± 0.024,0.859 ± 0.025
+BERTurk,Movie Reviews,natural,Product Reviews,truncated,58,3,False,0.615 ± 0.012,0.778 ± 0.192,0.836 ± 0.048
+BERTurk,Movie Reviews,natural,Hotel Reviews,not truncated,2036,947,True,0.911 ± 0.008,0.993 ± 0.001,0.840 ± 0.014
+BERTurk,Movie Reviews,natural,Hotel Reviews,truncated,196,180,True,0.917 ± 0.049,0.996 ± 0.003,0.771 ± 0.130
+BERTurk,Movie Reviews,natural,Tweets,not truncated,2210,993,True,0.596 ± 0.021,0.882 ± 0.021,0.388 ± 0.042
+BERTurk,Hotel Reviews,natural,Movie Reviews,not truncated,10461,5235,True,0.865 ± 0.004,0.811 ± 0.009,0.920 ± 0.001
+BERTurk,Hotel Reviews,natural,Movie Reviews,truncated,185,94,True,0.725 ± 0.017,0.798 ± 0.087,0.656 ± 0.095
+BERTurk,Hotel Reviews,natural,Product Reviews,not truncated,46750,2954,True,0.755 ± 0.006,0.673 ± 0.047,0.947 ± 0.011
+BERTurk,Hotel Reviews,natural,Product Reviews,truncated,58,3,False,0.743 ± 0.059,0.889 ± 0.192,0.915 ± 0.056
+BERTurk,Hotel Reviews,natural,Hotel Reviews,not truncated,2036,947,True,0.982 ± 0.003,0.977 ± 0.007,0.985 ± 0.002
+BERTurk,Hotel Reviews,natural,Hotel Reviews,truncated,196,180,True,0.961 ± 0.024,0.994 ± 0.010,0.917 ± 0.036
+BERTurk,Hotel Reviews,natural,Tweets,not truncated,2210,993,True,0.621 ± 0.022,0.919 ± 0.038,0.404 ± 0.055
+BERTurk,Tweets,natural,Movie Reviews,not truncated,10461,5235,True,0.356 ± 0.005,0.023 ± 0.005,0.992 ± 0.002
+BERTurk,Tweets,natural,Movie Reviews,truncated,185,94,True,0.372 ± 0.012,0.043 ± 0.011,0.985 ± 0.006
+BERTurk,Tweets,natural,Product Reviews,not truncated,46750,2954,True,0.487 ± 0.000,0.004 ± 0.001,0.998 ± 0.000
+BERTurk,Tweets,natural,Product Reviews,truncated,58,3,False,0.487 ± 0.000,0.000 ± 0.000,1.000 ± 0.000
+BERTurk,Tweets,natural,Hotel Reviews,not truncated,2036,947,True,0.441 ± 0.024,0.091 ± 0.026,0.998 ± 0.002
+BERTurk,Tweets,natural,Hotel Reviews,truncated,196,180,True,0.152 ± 0.038,0.080 ± 0.041,0.979 ± 0.036
+BERTurk,Tweets,natural,Tweets,not truncated,2210,993,True,0.918 ± 0.002,0.907 ± 0.003,0.927 ± 0.001
