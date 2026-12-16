@@ -1,0 +1,13 @@
+{
+  "eval_loss": 0.804922342300415,
+  "eval_accuracy": 0.9652181344272102,
+  "eval_precision": 0.8710408703110188,
+  "eval_recall": 0.8170664385136313,
+  "eval_macro_f1": 0.8415728203229174,
+  "eval_neg_recall": 0.6474966170500677,
+  "eval_pos_recall": 0.986636259977195,
+  "eval_pct_pred_positive": 0.9465880442678289,
+  "eval_f1_product_reviews": 0.8415728203229174,
+  "eval_mean_source_f1": 0.8415728203229174,
+  "best_checkpoint": "../checkpoints/xlmr_warmup_product_reviews_weighted_seed42\\checkpoint-30717"
+}

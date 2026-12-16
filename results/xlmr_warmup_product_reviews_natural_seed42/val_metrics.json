@@ -1,0 +1,13 @@
+{
+  "eval_loss": 0.16597755253314972,
+  "eval_accuracy": 0.9648335683459386,
+  "eval_precision": 0.8788973297468443,
+  "eval_recall": 0.8004557146009199,
+  "eval_macro_f1": 0.834398748923425,
+  "eval_neg_recall": 0.6123139377537212,
+  "eval_pos_recall": 0.9885974914481186,
+  "eval_pct_pred_positive": 0.9506473529034739,
+  "eval_f1_product_reviews": 0.834398748923425,
+  "eval_mean_source_f1": 0.834398748923425,
+  "best_checkpoint": "../checkpoints/xlmr_warmup_product_reviews_natural_seed42\\checkpoint-30717"
+}
