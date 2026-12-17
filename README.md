@@ -162,11 +162,11 @@ ModernBERT-TR is slightly better than BERTurk on Product, Movie and Hotel and we
 - [x] XLM-RoBERTa-base and ModernBERT-TR-base, Product conditions (3 seeds)
 - [x] External validation V4.1 of all models
 - [x] Three-architecture comparison
-- [ ] XLM-RoBERTa warmup analysis (running)
+- [x] XLM-RoBERTa warmup analysis (running)
 - [ ] Checkpoint transfer to Google Drive with checksum verification
 - [ ] Final report
 - [x] Domain-identification comparison: keyword-based vs ML-based vs original HUMIR labels (labelling accuracy, notebook 06)
-- [ ] Effect of domain-label quality on cross-domain sentiment results (proposed to the supervisor on 15 December; otherwise future work)
+- [ ] Effect of domain-label quality on cross-domain sentiment results 
 - [ ] 256 vs. 512 tokens: truncation analysis on the existing predictions (proposed to the supervisor on 15 December; all runs use 256 tokens)
 
 ## Reproducing the Experiments
