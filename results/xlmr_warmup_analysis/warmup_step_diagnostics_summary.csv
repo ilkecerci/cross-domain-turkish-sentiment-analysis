@@ -1,0 +1,13 @@
+mode,seed,steps,warmup_steps,lr_peak_step,lr_peak,lr_increasing_until_peak,lr_decreasing_after_peak,nonfinite_steps,nonfinite_pct,nonfinite_in_first_500_steps,nonfinite_after_500_steps,flag_skipped_steps,first_nonfinite_step
+natural,42,30717,3072,3072,2e-05,True,True,17,0.0553439463489273,6,11,0,1
+natural,123,30717,3072,3072,2e-05,True,True,15,0.048832893837288796,4,11,0,15
+natural,2026,30717,3072,3072,2e-05,True,True,18,0.05859947260474656,6,12,0,1
+weighted,42,30717,3072,3072,2e-05,True,True,18,0.05859947260474656,8,10,0,1
+weighted,123,30717,3072,3072,2e-05,True,True,20,0.06511052511638506,8,12,0,15
+weighted,2026,30717,3072,3072,2e-05,True,True,18,0.05859947260474656,6,12,0,1
+balanced,42,3882,389,389,2e-05,True,True,9,0.23183925811437403,8,1,0,16
+balanced,123,3882,389,389,2e-05,True,True,8,0.20607934054611024,6,2,0,16
+balanced,2026,3882,389,389,2e-05,True,True,6,0.1545595054095827,6,0,0,24
+sizematched,42,3882,389,389,2e-05,True,True,6,0.1545595054095827,5,1,0,9
+sizematched,123,3882,389,389,2e-05,True,True,8,0.20607934054611024,6,2,0,29
+sizematched,2026,3882,389,389,2e-05,True,True,7,0.18031942297784648,6,1,0,1

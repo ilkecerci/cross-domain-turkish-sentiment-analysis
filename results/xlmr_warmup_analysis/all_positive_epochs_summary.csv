@@ -1,0 +1,9 @@
+version,mode,all_positive_epochs,runs_never_left,best_val_f1_mean,best_val_f1_std
+original,natural,3,0,0.693,0.1407
+warmup,natural,0,0,0.8386,0.0038
+original,weighted,4,0,0.7258,0.1003
+warmup,weighted,0,0,0.8382,0.0029
+original,balanced,0,0,0.7478,0.0133
+warmup,balanced,0,0,0.7676,0.0219
+original,sizematched,4,1,0.6662,0.1589
+warmup,sizematched,2,0,0.6915,0.1237

@@ -1,0 +1,17 @@
+mode,target,diff_mean,seeds_warmup_better,seeds_warmup_worse
+balanced,Hotel Reviews,-0.02507362147697023,0,2
+balanced,Movie Reviews,-0.02657574899894984,0,2
+balanced,Product Reviews,0.02025122132876041,2,0
+balanced,Tweets,-0.022588265061129025,0,1
+natural,Hotel Reviews,0.3333444683958163,3,0
+natural,Movie Reviews,0.2204266884165844,2,1
+natural,Product Reviews,0.1509892295141131,2,0
+natural,Tweets,0.012457874008200032,1,0
+sizematched,Hotel Reviews,0.01790564410048917,2,1
+sizematched,Movie Reviews,0.040148272159659104,2,0
+sizematched,Product Reviews,0.02406731102236581,2,1
+sizematched,Tweets,0.025538719803864168,1,0
+weighted,Hotel Reviews,0.18617258528325056,2,0
+weighted,Movie Reviews,0.10137812145111946,2,0
+weighted,Product Reviews,0.11851127676111887,2,0
+weighted,Tweets,-0.07520958255141895,0,2
